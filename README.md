@@ -20,7 +20,7 @@ The quiz modes cover locating places, naming capitals, and identifying flags. Ea
 ## Maps and study cards
 
 - `map_data/world.topo.json` is the starter world map. The [shared-topology guide](map_data/README.md) covers validation and replacement. The game draws each arc once and uses the associated polygons for hit testing.
-- `map_data/europe.topo.json` supplies the eight reviewed regional sets. `map_data/divisions/` adds divisions for another 203 countries and territories from Natural Earth. Division names and levels reflect the source, which includes some historical and mixed-level boundaries.
+- `map_data/europe.topo.json` supplies the eight reviewed regional sets. `map_data/divisions/` adds divisions for another 203 countries and territories. Most come from Natural Earth, which includes some historical and mixed-level boundaries. Kenya uses all 47 counties from [geoBoundaries](map_data/README.md#worldwide-administrative-divisions).
 - The build reads the seven `*-factbook.md` files and uses archived profiles for additional country and territory cards in Learn. See the [Factbook data credits](map_data/README.md#factbook-cards).
 - Division blurbs cover all 13 provinces and territories of Canada, all 27 federal units of Brazil, and all nine provinces of South Africa. See the [division data guide](map_data/README.md#worldwide-administrative-divisions) for the blurb format and sources.
 - `assets/flags` holds 254 local 320-pixel PNGs from [Flagpedia](https://flagpedia.net/download/images). Region flag artwork is optional. To add it, set a region's `flag` property to the filename without `.png` and place that image in `assets/flags` with its source credit.

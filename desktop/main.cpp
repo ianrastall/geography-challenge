@@ -273,7 +273,8 @@ public:
         for (const auto& [country, division, total] : {
                 std::tuple{L"Japan", L"Tokyo", 47}, std::tuple{L"United States of America", L"California", 51},
                 std::tuple{L"Brazil", L"São Paulo", 27}, std::tuple{L"South Africa", L"Gauteng", 9},
-                std::tuple{L"Canada", L"Ontario", 13}, std::tuple{L"Fiji", L"Rotuma", 5}}) {
+                std::tuple{L"Canada", L"Ontario", 13}, std::tuple{L"Fiji", L"Rotuma", 5},
+                std::tuple{L"Kenya", L"Mombasa", 47}}) {
             pickCountry(country);
             expect(IsWindowEnabled(divisionBox_), "Country division picker was disabled");
             openPicker(Picker::division);
@@ -294,6 +295,9 @@ public:
                 "Division selection did not show its profile");
             if (std::wstring_view(country) == L"Canada")
                 expect(learnText().find(L"Hudson Bay") != std::wstring::npos, "Division card did not load its blurb");
+            if (std::wstring_view(country) == L"Kenya")
+                expect(layer().places[*selected_].contains({39.6682f, -4.0435f}),
+                    "Mombasa's city centre is outside the county polygon");
             setMode(Mode::locate);
             expect(round_.total() == 1, "Individual division could not be used in the location quiz");
             setMode(Mode::learn);
@@ -1190,7 +1194,7 @@ private:
             MessageBoxW(hwnd_,
                 L"World and regional boundaries: Natural Earth · naturalearthdata.com\n\n"
                 L"Monaco boundary: © OpenStreetMap contributors, ODbL · openstreetmap.org/copyright\n\n"
-                L"Vatican City boundary: geoBoundaries · geoboundaries.org\n\n"
+                L"Vatican City and Kenya county boundaries: geoBoundaries · geoboundaries.org\n\n"
                 L"Country flags: Flagpedia · flagpedia.net",
                 L"Geography Challenge Map Credits", MB_OK | MB_ICONINFORMATION);
         } else if (id == idSearch && notification == EN_CHANGE) {

@@ -22,7 +22,9 @@ Use UTF-8 when redirecting output. Windows PowerShell 5.1 writes UTF-16 with `>`
 
 Each file in `map_data/divisions` contains one country's named divisions and a coverage footprint. Shared borders are stored once inside each layer. The footprint follows the source divisions, including their coastlines and exclusions. The game's separately generalized world map supplies the national boundaries.
 
-The starter data comes from Natural Earth's 1:10m Admin 1 release 5.1.1. Countries need at least two mapped, named divisions to get a layer in this import. Whole-country placeholders and unnamed areas are filtered out. The source varies by country in the date and level of its boundaries. For example, Kenya's layer shows its former provinces.
+Most starter layers come from Natural Earth's 1:10m Admin 1 release 5.1.1. Countries need at least two mapped, named divisions to get a layer in this import. Whole-country placeholders and unnamed areas are filtered out. The source varies by country in the date and level of its boundaries.
+
+Kenya uses the 47 counties from the public-domain geoBoundaries layer `KEN-ADM1-32016919`, which represents 2020 boundaries supplied by RCMRD GeoPortal and Africa GeoPortal. The displayed names follow the First Schedule of Kenya's Constitution, and the division IDs use ISO 3166-2 codes. The importer simplifies shared interior edges while retaining the source's exterior footprint at the atlas coordinate precision. [Source metadata](https://www.geoboundaries.org/api/current/gbOpen/KEN/ADM1/) · [Source GeoJSON snapshot](https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KEN/ADM1/geoBoundaries-KEN-ADM1.geojson) · [Constitution of Kenya](https://kenyalaw.org/akn/ke/act/2010/constitution/eng)
 
 The desktop build reads optional blurbs from `map_data/division-blurbs.json`. Use a UTF-8 JSON object with each value containing the blurb text. Each key can be the feature's `division_code` from the topology or the displayed `Country / Division` pair, such as `Japan / Tokyo`. Use `\n\n` in a string to separate paragraphs. These blurbs can be added without editing the map geometry.
 
@@ -33,6 +35,12 @@ To recreate the starter layers, install `tools/requirements-world.txt` and run t
 ```sh
 python -m pip install -r tools/requirements-world.txt
 python tools/seed_world_divisions.py path/to/ne_10m_admin_1_states_provinces.zip
+```
+
+Regenerate Kenya separately from its source GeoJSON.
+
+```sh
+python tools/seed_kenya_counties.py path/to/geoBoundaries-KEN-ADM1.geojson
 ```
 
 ## Add or edit a map

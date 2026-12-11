@@ -15,6 +15,7 @@ from seed_world_map import polygonal
 
 
 MAP_DATA = ROOT / "map_data"
+REPLACED_COUNTRIES = {"KEN"}  # Imported from geoBoundaries by seed_kenya_counties.py.
 
 
 def division_name(row):
@@ -30,6 +31,8 @@ def read_divisions(archive, countries, curated):
             row = item.record.as_dict()
             code = row["adm0_a3"]
             require(code in countries, f"{code}: no matching world map feature")
+            if code in REPLACED_COUNTRIES:
+                continue
             # +00? and +99? refer to whole-country or unassigned geometry.
             if countries[code]["name"] in curated or "+" in row["adm1_code"] or not row["name"].strip():
                 continue
