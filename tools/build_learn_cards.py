@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MAP_DATA = ROOT / "map_data"
 FLAGS = ROOT / "assets" / "flags"
-DOWNLOADS = ROOT / "something"
+DOWNLOADS = ROOT / "source_data"  # Downloaded datasets; ignored by git.
 
 FACTBOOK_REPO = "https://github.com/factbook/factbook.json"
 CSC_REPO = "https://github.com/dr5hn/countries-states-cities-database"

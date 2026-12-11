@@ -6,3 +6,6 @@ __pycache__/
 /*.lua
 /svg/
 /unity-spark-asia/
+
+# Downloaded source datasets for tools/build_learn_cards.py
+/source_data/
