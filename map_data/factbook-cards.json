@@ -1,0 +1,691 @@
+{
+  "revision": "144d6977b2b01ac1cbd220de754c0a005616760b",
+  "profiles": {
+    "ABW": {
+      "sources": [
+        "central-america-n-caribbean/aa.json"
+      ],
+      "fields": {
+        "Background": "Discovered and claimed for Spain in 1499, Aruba was acquired by the Dutch in 1636. Three main industries have since dominated the island's economy: gold mining, oil refining, and tourism. A 19th-century gold rush was followed by prosperity brought on by the opening of an oil refinery in 1924. The last decades of the 20th century saw a boom in the tourism industry. Aruba seceded from the Netherlands Antilles in 1986 and became a separate, semi-autonomous member of the Kingdom of the Netherlands. Movement toward full independence was halted at Aruba's request in 1990.",
+        "Location": "Caribbean, island in the Caribbean Sea, north of Venezuela",
+        "Terrain": "flat with a few hills; scant vegetation",
+        "Area": "180 sq km",
+        "Population": "125,063 (2024 est.)",
+        "Languages": "Papiamento (official) (a creole language that mixes Portuguese, Spanish, Dutch, English, French, African languages, and Arawak) 69.4%, Spanish 13.7%, English (widely spoken) 7.1%, Dutch (official) 6.1%, Chinese 1.5%, other 1.7%, unspecified 0.4% (2010 est.)",
+        "Capital": "Oranjestad",
+        "Government type": "parliamentary democracy; part of the Kingdom of the Netherlands"
+      }
+    },
+    "AIA": {
+      "sources": [
+        "central-america-n-caribbean/av.json"
+      ],
+      "fields": {
+        "Background": "English settlers from Saint Kitts first colonized Anguilla in 1650. Great Britain administered the island until the early 19th century, when -- against the wishes of the inhabitants -- Anguilla was incorporated into a single British dependency along with Saint Kitts and Nevis. Several attempts at separation failed. In 1971, two years after a revolt, Anguilla was finally allowed to secede; this arrangement was formally recognized in 1980, when Anguilla became a separate British dependency. In 2017, Hurricane Irma caused extensive damage on the island, particularly to communications and residential and business infrastructure.",
+        "Location": "Caribbean, islands between the Caribbean Sea and North Atlantic Ocean, east of Puerto Rico",
+        "Terrain": "flat and low-lying island of coral and limestone",
+        "Area": "91 sq km",
+        "Population": "19,416 (2024 est.)",
+        "Languages": "English (official)",
+        "Capital": "The Valley",
+        "Government type": "parliamentary democracy (House of Assembly); self-governing overseas territory of the UK"
+      }
+    },
+    "ALD": {
+      "sources": [
+        "europe/fi.json"
+      ],
+      "fields": {
+        "Background": "Åland is an island region of Finland. It is called Åland in Swedish and Ahvenanmaa in Finnish.",
+        "Internet domain": "The islands have their own country-code domain, .ax."
+      }
+    },
+    "ASM": {
+      "sources": [
+        "australia-oceania/aq.json"
+      ],
+      "fields": {
+        "Background": "Tutuila -- the largest island in American Samoa -- was settled by 1000 B.C., and the island served as a refuge for exiled chiefs and defeated warriors from the other Samoan islands. The Manu’a Islands, which are also now part of American Samoa, developed a traditional chiefdom that maintained autonomy by controlling oceanic trade. In 1722, Dutch explorer Jacob ROGGEVEEN was the first European to sail through the Manu’a Islands, and he was followed by French explorer Louis Antoine DE BOUGAINVILLE in 1768. Whalers and missionaries arrived in American Samoa in the 1830s, but American and European traders tended to favor the port in Apia -- now in independent Samoa -- over the smaller and less-developed Pago Pago on Tutuila. In the mid-1800s, a dispute arose in Samoa over control of the Samoan archipelago, with different chiefs gaining support from Germany, the UK, and the US. In 1872, the high chief of Tutuila offered the US exclusive rights to Pago Pago in return for US protection, but the US rejected this offer. As fighting resumed, the US agreed to the chief’s request in 1878 and set up a coaling station at Pago Pago. In 1899, with continued disputes over succession, Germany and the US agreed to divide the Samoan islands, while the UK withdrew its claims in exchange for parts of the Solomon Islands. Local chiefs on Tutuila formally ceded their land to the US in 1900, followed by the chief of Manu’a in 1904. The territory was officially named “American Samoa” in 1911.\n\nThe US administered the territory through the Department of the Navy. In 1949, there was an attempt to organize the territory, granting it formal self-government, but local chiefs helped defeat the measure in the US Congress. Administration was transferred to the Department of the Interior in 1951, and in 1967, American Samoa adopted a constitution that provides significant protections for traditional Samoan land-tenure rules, language, and culture. In 1977, after four attempts, voters approved a measure to directly elect their governor. Nevertheless, American Samoa officially remains an unorganized territory, and people born in American Samoa are US nationals rather than US citizens.",
+        "Location": "Oceania, group of islands in the South Pacific Ocean, about halfway between Hawaii and New Zealand",
+        "Terrain": "five volcanic islands with rugged peaks and limited coastal plains, two coral atolls (Rose Atoll, Swains Island)",
+        "Area": "224 sq km",
+        "Population": "43,268 (2025 est.)",
+        "Languages": "Samoan 87.9% (closely related to Hawaiian and other Polynesian languages), English 3.3%, Tongan 2.1%, other Pacific Islander 4.1%, Asian languages 2.1%, other 0.5% (2020 est.)",
+        "Capital": "Pago Pago\npronounced PAHN-go PAHN-go",
+        "Government type": "unincorporated, unorganized Territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 3 districts and 2 islands* are considered second-order; Eastern, Manu'a, Rose Island*, Swains Island*, Western"
+      }
+    },
+    "ATC": {
+      "sources": [
+        "australia-oceania/at.json"
+      ],
+      "fields": {
+        "Background": "Indonesian fishermen have long fished in the area around Ashmore Reef and Cartier Island. British explorers were the first Europeans to see Cartier Island and Ashmore Reef in 1800 and 1811, respectively. American whalers frequently sailed by the islands in the 1850s and later settled to mine the phosphate deposits on Ashmore Reef, which were exhausted by 1891. The UK disputed US access to Ashmore Reef and formally annexed it in 1878. Cartier Island was annexed in 1909. In 1931, the UK transferred the islands to Australia, which accepted them in 1934 as part of Western Australia. In 1938, Australia transferred governance to the Northern Territory. During World War II, Cartier Island was used as a bombing range. In 1978, governance of Ashmore and Cartier Islands was moved to the federal government. Ashmore Reef and Cartier Island became marine reserves in 1983 and 2000 respectively.\n\nIn 1974, Australia and Indonesia signed a memorandum of understanding (MOU) to allow Indonesian fishermen to continue fishing around the islands. The MOU also allows Indonesian fishermen to visit the graves of past fishermen, replenish their fresh water, and shelter in the West Island Lagoon of Ashmore Reef. In the 1990s, Indonesia challenged Australia’s claim to the islands, which was settled in a maritime boundary treaty in 1997. The islands were a popular first point of contact for migrants and refugees seeking to enter Australia, so in 2001, Australia declared the islands to be outside the Australian migration zone.",
+        "Location": "Southeastern Asia, islands in the Indian Ocean, midway between northwestern Australia and Timor island; Ashmore Reef is 840 km west of Darwin and 610 km north of Broome; Cartier Islet is 70 km east of Ashmore Reef",
+        "Terrain": "low with sand and coral",
+        "Area": "5 sq km",
+        "Population": "no permanent inhabitants"
+      }
+    },
+    "ATF": {
+      "sources": [
+        "antarctica/fs.json"
+      ],
+      "fields": {
+        "Background": "In 2007, the Iles Eparses became an integral part of the French Southern and Antarctic Lands (TAAF). The Southern Lands are now divided into five administrative districts, two of which are archipelagos, the Iles Crozet and Iles Kerguelen; the third is a district composed of two volcanic islands, Ile Saint-Paul and Ile Amsterdam; the fourth, Iles Eparses, consists of five scattered tropical islands around Madagascar. They contain no permanent inhabitants and are visited only by researchers studying the native fauna, scientists at the various scientific stations, fishermen, and military personnel. The fifth district is the Antarctic portion, which consists of \"Adelie Land,\" a thin slice of the Antarctic continent discovered and claimed by the French in 1840.\n\nIle Amsterdam: Discovered but not named in 1522 by the Spanish, the island subsequently received the appellation of Nieuw Amsterdam from a Dutchman; it was claimed by France in 1843. A short-lived attempt at cattle farming began in 1871. A French meteorological station established on the island in 1949 is still in use.\n\nIle Saint Paul: Claimed by France since 1893, the island was a fishing industry center from 1843 to 1914. In 1928, a spiny lobster cannery was established, but when the company went bankrupt in 1931, seven workers were abandoned. Only two survived until 1934 when rescue finally arrived.\n\nIles Crozet: A large archipelago formed from the Crozet Plateau, Iles Crozet is divided into two main groups: L'Occidental (the West), which includes Ile aux Cochons, Ilots des Apotres, Ile des Pingouins, and the reefs Brisants de l'Heroine; and L'Oriental (the East), which includes Ile d'Est and Ile de la Possession, the largest island of the Crozets. Discovered and claimed by France in 1772, the islands were used for seal hunting and as a base for whaling. Originally administered as a dependency of Madagascar, they became part of the TAAF in 1955.\n\nIles Kerguelen: This island group, discovered in 1772, consists of one large island (Ile Kerguelen) and about 300 smaller islands. A permanent group of 50 to 100 scientists resides at the main base at Port-aux-Francais.\n\nAdelie Land: The only non-insular district of the TAAF is the Antarctic claim known as \"Adelie Land.\" The US Government does not recognize it as a French dependency.\n\nBassas da India: A French possession since 1897, this atoll is a volcanic rock surrounded by reefs and is awash at high tide.\n\nEuropa Island: This heavily wooded island has been a French possession since 1897; it is the site of a small military garrison that staffs a weather station.\n\nGlorioso Islands: A French possession since 1892, the Glorioso Islands are composed of two lushly vegetated coral islands (Ile Glorieuse and Ile du Lys) and three rock islets. A military garrison operates a weather and radio station on Ile Glorieuse.\n\nJuan de Nova Island: Named after a famous 15th-century Spanish navigator and explorer, the island has been a French possession since 1897. It has been exploited for its guano and phosphate. Presently a small military garrison oversees a meteorological station.\n\nTromelin Island: First explored by the French in 1776, the island came under the jurisdiction of Reunion in 1814. At present, it serves as a sea turtle sanctuary and is the site of an important meteorological station.",
+        "Location": "southeast and east of Africa, islands in the southern Indian Ocean, some near Madagascar and others about equidistant between Africa, Antarctica, and Australia; note - French Southern and Antarctic Lands include Ile Amsterdam, Ile Saint-Paul, Iles Crozet, Iles Kerguelen, Bassas da India, Europa Island, Glorioso Islands, Juan de Nova Island, and Tromelin Island in the southern Indian Ocean, along with the French-claimed sector of Antarctica, \"Adelie Land\"; the US does not recognize the French claim to \"Adelie Land\"",
+        "Terrain": "Ile Amsterdam (Ile Amsterdam et Ile Saint-Paul): a volcanic island with steep coastal cliffs; the center floor of the volcano is a large plateau\nIle Saint-Paul (Ile Amsterdam et Ile Saint-Paul): triangular in shape, the island is the top of a volcano, rocky with steep cliffs on the eastern side; has active thermal springs\nIles Crozet: a large archipelago formed from the Crozet Plateau is divided into two groups of islands\nIles Kerguelen: the interior of the large island of Ile Kerguelen is composed of high mountains, hills, valleys, and plains with peninsulas stretching off its coasts\nBassas da India (Iles Eparses): atoll, awash at high tide; shallow (15 m) lagoon\nEuropa Island, Glorioso Islands, Juan de Nova Island: low, flat, and sandy\nTromelin Island (Iles Eparses): low, flat, sandy; likely volcanic seamount",
+        "Population": "no permanent inhabitants",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but the 5 administrative districts are Iles Crozet, Iles Éparses, Iles Kerguelen, Ile Saint-Paul et Ile Amsterdam, and \"Adelie Land,\" a claim in Antarctica that the US does not recognize"
+      }
+    },
+    "BLM": {
+      "sources": [
+        "central-america-n-caribbean/tb.json"
+      ],
+      "fields": {
+        "Background": "In 1493, Christopher COLUMBUS named Saint Barthelemy for his brother Bartolomeo, but the island was first settled by the French in 1648. In 1784, France sold the island to Sweden, which renamed the largest town Gustavia after the Swedish King GUSTAV III and made it a free port; the island prospered as a trade and supply center during the colonial wars of the 18th century. France repurchased the island in 1877 and took control the following year, placing it under the administration of Guadeloupe. Saint Barthelemy retained its free port status along with various Swedish appellations such as Swedish street and town names, and the three-crown symbol on the coat of arms. In 2003, the islanders voted to secede from Guadeloupe, and in 2007, the island became a French overseas collectivity. In 2012, it became an overseas territory of the EU, allowing it to exert local control over the permanent and temporary immigration of foreign workers, including non-French European citizens. Hurricane Irma hit the island in 2017 and caused extensive damage.",
+        "Location": "Caribbean, island between the Caribbean Sea and the North Atlantic Ocean; located in the Leeward Islands (northern) group; Saint Barthelemy lies east of the US Virgin Islands",
+        "Terrain": "hilly, almost completely surrounded by shallow-water reefs, with plentiful beaches",
+        "Area": "25 sq km",
+        "Population": "7,079 (2025 est.)",
+        "Capital": "Gustavia",
+        "Government type": "parliamentary democracy (Territorial Council); overseas collectivity of France"
+      }
+    },
+    "BMU": {
+      "sources": [
+        "north-america/bd.json"
+      ],
+      "fields": {
+        "Background": "Bermuda was first settled in 1609 by shipwrecked English colonists heading for Virginia. Self-governing since 1620, Bermuda is the oldest and most populous of the British Overseas Territories. Vacationing on the island to escape North American winters first developed in Victorian times. Tourism continues to be important for the island's economy, although international business has overtaken it in recent years as Bermuda has developed into a highly successful offshore financial center. A referendum on independence from the UK was soundly defeated in 1995.",
+        "Location": "North America, group of islands in the North Atlantic Ocean, east of South Carolina (US)",
+        "Terrain": "low hills separated by fertile depressions",
+        "Area": "54 sq km",
+        "Population": "72,800 (2024 est.)",
+        "Languages": "English (official), Portuguese",
+        "Capital": "Hamilton",
+        "Government type": "Overseas Territory of the UK with limited self-government; parliamentary democracy",
+        "Administrative divisions": "9 parishes and 2 municipalities*; Devonshire, Hamilton, Hamilton*, Paget, Pembroke, Saint George*, Saint George's, Sandys, Smith's, Southampton, Warwick"
+      }
+    },
+    "CLP": {
+      "sources": [
+        "north-america/ip.json"
+      ],
+      "fields": {
+        "Background": "This isolated atoll was named for John CLIPPERTON, an English pirate who was rumored to have made it his hideout early in the 18th century. Annexed by France in 1855 and claimed by the US, it was seized by Mexico in 1897. Arbitration eventually awarded the island to France in 1931, which took possession in 1935.",
+        "Location": "Middle America, atoll in the North Pacific Ocean, 1,120 km southwest of Mexico",
+        "Terrain": "coral atoll",
+        "Area": "6 sq km",
+        "Population": "uninhabited"
+      }
+    },
+    "CNM": {
+      "sources": [
+        "europe/cy.json"
+      ],
+      "fields": {
+        "Background": "The United Nations Buffer Zone separates the lines of the Cypriot National Guard and those of Turkish and Turkish Cypriot forces. The UN Peacekeeping Force in Cyprus, deployed since 1964, maintains the zone and supervises the ceasefire that took effect in August 1974."
+      }
+    },
+    "CSI": {
+      "sources": [
+        "australia-oceania/cr.json"
+      ],
+      "fields": {
+        "Background": "The widely scattered Coral Sea Islands were first charted in 1803, but they were too small to host permanent human habitation. The 1870s and 1880s saw attempts at guano mining, but these were soon abandoned. The islands became an Australian territory in 1969, and the boundaries were extended in 1997. A small meteorological staff has operated on the Willis Islets since 1921, and several other islands host unmanned weather stations, beacons, and lighthouses. Much of the territory lies within national marine nature reserves.",
+        "Location": "Oceania, islands in the Coral Sea, northeast of Australia",
+        "Terrain": "sand and coral reefs and islands (cays)",
+        "Area": "3 sq km less than",
+        "Population": "no permanent inhabitants"
+      }
+    },
+    "CUW": {
+      "sources": [
+        "central-america-n-caribbean/uc.json"
+      ],
+      "fields": {
+        "Background": "The original Arawak Indian settlers who arrived on Curaçao from South America in about A.D. 1000 were largely enslaved by the Spanish early in the 16th century and forcibly relocated to other colonies where labor was needed. The Dutch seized Curaçao from the Spanish in 1634. Once the center of the Caribbean slave trade, Curaçao was hard hit economically when the Dutch abolished slavery in 1863. Its prosperity (and that of neighboring Aruba) was restored in the early 20th century with the construction of the Isla Refineria to service the newly discovered Venezuelan oilfields. In 1954, Curaçao and several other Dutch Caribbean colonies were reorganized as the Netherlands Antilles, part of the Kingdom of the Netherlands. In referenda in 2005 and 2009, the citizens of Curaçao voted to become a self-governing country within the Kingdom of the Netherlands. The change in status became effective in 2010 with the dissolution of the Netherlands Antilles.",
+        "Location": "Caribbean, an island in the Caribbean Sea, 55 km off the coast of Venezuela",
+        "Terrain": "generally low, hilly terrain",
+        "Area": "444 sq km",
+        "Population": "153,289 (2024 est.)",
+        "Languages": "Papiamento (official) (a creole language that is a mixture of Portuguese, Spanish, Dutch, English, and, to a lesser extent, French, as well as elements of African languages and the language of the Arawak) 80%, Dutch (official) 8.8%, Spanish 5.6%, English (official) 3.1%, other 2.3%, unspecified 0.3% (2011 est.)",
+        "Capital": "Willemstad",
+        "Government type": "parliamentary democracy"
+      }
+    },
+    "CYM": {
+      "sources": [
+        "central-america-n-caribbean/cj.json"
+      ],
+      "fields": {
+        "Background": "The British colonized the Cayman Islands during the 18th and 19th centuries, and Jamaica -- also a British colony at the time -- administered the islands after 1863. In 1959, the islands became a territory within the Federation of the West Indies. When the Federation dissolved in 1962, the Cayman Islands chose to remain a British dependency. The territory has transformed itself into a significant offshore financial center.",
+        "Location": "Caribbean, three-island group (Grand Cayman, Cayman Brac, Little Cayman) in Caribbean Sea, 240 km south of Cuba and 268 km northwest of Jamaica",
+        "Terrain": "low-lying limestone base surrounded by coral reefs",
+        "Area": "264 sq km",
+        "Population": "66,653 (2024 est.)",
+        "Languages": "English (official) 88.8%, Spanish 3.9%, Filipino 3.8%, other 2.8%, unspecified 0.7% (2021 est.)",
+        "Capital": "George Town (on Grand Cayman)",
+        "Government type": "parliamentary democracy; self-governing overseas territory of the UK",
+        "Administrative divisions": "6 districts; Bodden Town, Cayman Brac and Little Cayman, East End, George Town, North Side, West Bay"
+      }
+    },
+    "CYN": {
+      "sources": [
+        "europe/cy.json"
+      ],
+      "fields": {
+        "Background": "The Turkish Cypriot-administered part of the island declared itself the Turkish Republic of Northern Cyprus in 1983. The archived Factbook identifies Türkiye as the only country recognizing it."
+      }
+    },
+    "ESB": {
+      "sources": [
+        "europe/dx.json"
+      ],
+      "fields": {
+        "Background": "By terms of the 1960 Treaty of Establishment that created the independent Republic of Cyprus, the UK retained full sovereignty and jurisdiction over two areas of almost 254 square kilometers -- Akrotiri and Dhekelia. The larger of these is the Dhekelia Sovereign Base Area, which is also referred to as the Eastern Sovereign Base Area.",
+        "Location": "Eastern Mediterranean, on the southeast coast of Cyprus near Famagusta",
+        "Capital": "Episkopi Cantonment (base administrative center for Akrotiri and Dhekelia); located in Akrotiri"
+      }
+    },
+    "FLK": {
+      "sources": [
+        "south-america/fk.json"
+      ],
+      "fields": {
+        "Background": "Although first sighted by an English navigator in 1592, the first landing (English) did not occur until almost a century later in 1690, and the first settlement (French) was not established until 1764. The colony was turned over to Spain two years later, and the islands have since been the subject of a territorial dispute, first between Britain and Spain, then between Britain and Argentina. The UK asserted its claim to the islands by establishing a naval garrison there in 1833. Argentina invaded the islands in 1982. The British responded with an expeditionary force and after fierce fighting forced an Argentine surrender on 14 June 1982. With hostilities ended and Argentine forces withdrawn, UK administration resumed. In response to renewed calls from Argentina for Britain to relinquish control of the islands, a referendum was held in 2013 that resulted in 99.8% of the population voting to remain a part of the UK.",
+        "Location": "Southern South America, islands in the South Atlantic Ocean, about 500 km east of southern Argentina",
+        "Terrain": "rocky, hilly, mountainous with some boggy, undulating plains",
+        "Area": "12,173 sq km",
+        "Population": "3,142 (2021)",
+        "Languages": "English 89%, Spanish 7.7%, other 3.3% (2006 est.)",
+        "Capital": "Stanley",
+        "Government type": "parliamentary democracy (Legislative Assembly); self-governing overseas territory of the UK"
+      }
+    },
+    "FRO": {
+      "sources": [
+        "europe/fo.json"
+      ],
+      "fields": {
+        "Background": "The Faroe Islands were already populated by about A.D. 500, but whether the original settlers were Celtic or early Norse (or someone else) has yet to be determined. Viking settlers arrived on the islands in the 9th century, and the islands served as an important stepping stone for medieval Viking exploration of the North Atlantic. The islands have been connected politically to Denmark since the 14th century, and today the Faroe Islands are a self-governing dependency of Denmark. The Home Rule Act of 1948 granted a high degree of self-government to the Faroese, who have autonomy over most internal affairs and external trade, while Denmark is responsible for justice, defense, and some foreign affairs. The Faroe Islands are not part of the European Union.",
+        "Location": "Northern Europe, island group between the Norwegian Sea and the North Atlantic Ocean, about halfway between Iceland and Norway",
+        "Terrain": "rugged, rocky, some low peaks; cliffs along most of coast",
+        "Area": "1,393 sq km",
+        "Population": "52,933 (2024 est.)",
+        "Languages": "Faroese 93.8% (derived from Old Norse), Danish 3.2%, other 3% (2011 est.)",
+        "Capital": "Torshavn",
+        "Government type": "parliamentary democracy (Faroese Parliament); part of the Kingdom of Denmark",
+        "Administrative divisions": "29 first-order municipalities (kommunur, singular - kommuna) Eidhi, Eystur, Famjin, Fuglafjordhur, Fugloy, Hov, Husavik, Hvalba, Hvannasund, Klaksvik, Kunoy, Kvivik, Nes, Porkeri, Runavik, Sandur, Sjovar, Skalavik, Skopun, Skuvoy, Sorvagur, Sumba, Sunda, Torshavn, Tvoroyri, Vagar, Vagur, Vestmanna, Vidhareidhi"
+      }
+    },
+    "GGY": {
+      "sources": [
+        "europe/gk.json"
+      ],
+      "fields": {
+        "Background": "Guernsey and the other Channel Islands represent the last remnants of the medieval Duchy of Normandy, which held sway in both France and England. The islands were the only British soil that Germany occupied in World War II. The Bailiwick of Guernsey consists of the main island of Guernsey and a number of smaller islands, including Alderney, Sark, Herm, Jethou, Brecqhou, and Lihou. The Bailiwick is a self-governing British Crown dependency that is not part of the UK. However, the UK Government is constitutionally responsible for its defense and international representation.",
+        "Location": "Western Europe, islands in the English Channel, northwest of France",
+        "Terrain": "mostly flat with low hills in southwest",
+        "Area": "78 sq km",
+        "Population": "67,923 (2025 est.)",
+        "Languages": "English, French, Norman-French dialect spoken in country districts",
+        "Capital": "Saint Peter Port",
+        "Government type": "parliamentary democracy (States of Deliberation)",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 10 parishes: Castel, Forest, Saint Andrew, Saint Martin, Saint Peter Port, Saint Pierre du Bois, Saint Sampson, Saint Saviour, Torteval, Vale"
+      }
+    },
+    "GIB": {
+      "sources": [
+        "europe/gi.json"
+      ],
+      "fields": {
+        "Background": "Spain reluctantly ceded the strategically important Gibraltar to Great Britain in the 1713 Treaty of Utrecht, and the British garrison at Gibraltar was formally declared a colony in 1830. In a referendum held in 1967, Gibraltarians voted overwhelmingly to remain a British dependency. After the UK granted Gibraltar autonomy in 1969, Spain closed the border and severed all communication links. Between 1997 and 2002, the UK and Spain held a series of talks on establishing temporary joint sovereignty over Gibraltar. In response to these talks, the Gibraltar Government called a referendum in 2002 in which the majority of citizens voted overwhelmingly against sharing sovereignty with Spain. Since 2004, Spain, the UK, and Gibraltar have held tripartite talks to resolve problems that affect the local population, and work continues on cooperation agreements in areas such as taxation and financial services, communications and maritime security, legal and customs services, environmental protection, and education and visa services. A new noncolonial constitution came into force in 2007, and the European Court of First Instance recognized Gibraltar's right to regulate its own tax regime in 2008. The UK retains responsibility for defense, foreign relations, internal security, and financial stability.\n\nSpain and the UK continue to spar over the territory. In 2009, for example, a dispute over Gibraltar's claim to territorial waters extending out three miles gave rise to periodic non-violent maritime confrontations between Spanish and UK naval patrols. Spain renewed its demands for an eventual return of Gibraltar to Spanish control after the UK’s 2016 vote to leave the EU, but London has dismissed any connection between the vote and its sovereignty over Gibraltar.",
+        "Location": "Southwestern Europe, bordering the Strait of Gibraltar, which links the Mediterranean Sea and the North Atlantic Ocean, on the southern coast of Spain",
+        "Terrain": "a narrow coastal lowland borders the Rock of Gibraltar",
+        "Area": "7 sq km",
+        "Population": "29,733 (2025 est.)",
+        "Languages": "English (used in schools and for official purposes), Spanish, Italian, Portuguese",
+        "Capital": "Gibraltar",
+        "Government type": "parliamentary democracy (Parliament); self-governing overseas territory of the UK"
+      }
+    },
+    "GRL": {
+      "sources": [
+        "north-america/gl.json"
+      ],
+      "fields": {
+        "Background": "Greenland, the world's largest island, is about 80% ice capped. The Inuit came to Greenland from North America in a series of migrations that stretched from 2500 BC to the11th century. Vikings reached the island in the 10th century from Iceland; Danish colonization began in the 18th century, and Greenland became part of the Kingdom of Denmark in 1953. It joined the European Community (now the EU) with Denmark in 1973 but withdrew in 1985 over a dispute centered on stringent fishing quotas. Greenland remains a member of the EU's Overseas Countries and Territories Association. The Danish parliament granted Greenland home rule in 1979; the law went into effect the following year. Greenland voted in favor of self-government in 2008 and acquired greater responsibility for internal affairs when the Act on Greenland Self-Government was signed into law in 2009. The Kingdom of Denmark, however, continues to exercise control over several policy areas on behalf of Greenland, including foreign affairs, security, and financial policy, in consultation with Greenland's Self-Rule Government.",
+        "Location": "Northern North America, island between the Arctic Ocean and the North Atlantic Ocean, northeast of Canada",
+        "Terrain": "flat to gradually sloping icecap covers all but a narrow, mountainous, barren, rocky coast",
+        "Area": "2,166,086 sq km",
+        "Population": "57,751 (2024 est.)",
+        "Languages": "Greenlandic, Danish, English",
+        "Capital": "Nuuk",
+        "Government type": "parliamentary democracy (Parliament of Greenland or Inatsisartut)",
+        "Administrative divisions": "5 municipalities (kommuner, singular - kommune); Avannaata, Kujalleq, Qeqertalik, Qeqqata, Sermersooq"
+      }
+    },
+    "GUM": {
+      "sources": [
+        "australia-oceania/gq.json"
+      ],
+      "fields": {
+        "Background": "Guam was settled by Austronesian people around 1500 B.C. These people became the indigenous Chamorro and were influenced by later migrations, including the Micronesians in the first millennium A.D., and island Southeast Asians around 900. Society was stratified, with higher classes living along the coast and lower classes living inland. Spanish explorer Ferdinand MAGELLAN was the first European to see Guam in 1521, and Spain claimed the island in 1565 because it served as a refueling stop for ships between Mexico and the Philippines. Spain formally colonized Guam in 1668. Spain’s brutal repression of the Chamorro, along with new diseases and intermittent warfare, reduced the indigenous population from more than 100,000 to less than 5,000 by the 1700s. Spain tried to repopulate the island by forcing people from nearby islands to settle on Guam and preventing them from escaping.\n\nGuam became a hub for whalers and traders in the western Pacific in the early 1800s. During the 1898 Spanish-American War, the US Navy occupied Guam and set up a military administration. The US Navy opposed local control of government despite repeated petitions from the Chamorro. Japan invaded Guam in 1941 and instituted a repressive regime. During the US recapture of Guam in 1944, the island’s two largest villages were destroyed. After World War II, political pressure from local Chamorro leaders led to Guam being established as an unincorporated organized US territory in 1950, with US citizenship granted to all Chamorro. In a referendum in 1982, more than 75% of voters chose closer relations with the US over independence, although no change in status was made because of disagreements on the future right of Chamorro self-determination. The US military holds about 29% of Guam’s land and stations several thousand troops on the island. The installations are some of the most strategically important US bases in the Pacific; they also constitute the island’s most important source of income and economic stability.",
+        "Location": "Oceania, island in the North Pacific Ocean, about three-quarters of the way from Hawaii to the Philippines",
+        "Terrain": "volcanic origin, surrounded by coral reefs; relatively flat coralline limestone plateau (source of most fresh water), with steep coastal cliffs and narrow coastal plains in north, low hills in center, mountains in south",
+        "Area": "544 sq km",
+        "Population": "169,532 (2024 est.)",
+        "Languages": "English 43.3%, Filipino 24.9%, Chamorro 16%, other Pacific Island languages 9.4%, Asian languages 6.5% (2020 est.)",
+        "Capital": "Hagatna (Agana)",
+        "Government type": "unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches"
+      }
+    },
+    "HKG": {
+      "sources": [
+        "east-n-southeast-asia/hk.json"
+      ],
+      "fields": {
+        "Background": "The UK seized Hong Kong in 1841, and China formally ceded it the following year at the end of the First Opium War. The Kowloon Peninsula was added in 1860 at the end of the Second Opium War, and the UK obtained a 99-year lease of the New Territories in 1898. Pursuant to a UK-China agreement in 1984, Hong Kong became the Hong Kong Special Administrative Region (HKSAR) of the People's Republic of China as of 1 July 1997. In this agreement, China promised that, under its \"one country, two systems\" formula, China's socialist economic and strict political system would not be imposed on Hong Kong and that Hong Kong would enjoy a \"high degree of autonomy\" in all matters except foreign and defense affairs for the next 50 years.\n\nAfter the handover, Hong Kong continued to enjoy success as an international financial center. However, growing Chinese political influence and dissatisfaction with the Hong Kong Government in the 2010s became central issues and led to considerable civil unrest, including large-scale pro-democracy demonstrations in 2019 after the HKSAR attempted to revise a local ordinance to allow extraditions to mainland China. In response to the protests, the governments of the HKSAR and China reduced the city's autonomy and placed new restrictions on the rights of Hong Kong residents, moves that were widely criticized as contravening obligations under the Hong Kong Basic Law and the Sino-British Joint Declaration. Democratic lawmakers and political figures were arrested in a widespread crackdown, while others fled abroad. At the same time, dozens of civil society groups and several independent media outlets were closed or disbanded. In 2021, Beijing imposed a more restrictive electoral system, restructuring the Legislative Council (LegCo) and allowing only government-approved candidates to run for office. The changes ensured that virtually all seats in the 2021 LegCo election went to pro-establishment candidates and effectively ended political opposition to Beijing. In 2024, the LegCo passed a new national security law (Article 23 of the Basic Law) further expanding the Hong Kong Government's power to curb dissent.",
+        "Location": "Eastern Asia, bordering the South China Sea and China",
+        "Terrain": "hilly to mountainous with steep slopes; lowlands in north",
+        "Area": "1,108 sq km",
+        "Population": "7,305,556 (2025 est.)",
+        "Government type": "presidential limited democracy; a special administrative region of the People's Republic of China"
+      }
+    },
+    "HMD": {
+      "sources": [
+        "antarctica/hm.json"
+      ],
+      "fields": {
+        "Background": "American sailor John HEARD discovered Heard Island in 1853 while fellow American William MCDONALD discovered the McDonald Islands the following year. Starting in 1855, sealers lived on the islands and harvested elephant seal oil; by the time the practice was ended in 1877, most of the islands’ seals were killed. The UK formally claimed the islands in 1910, and Australian explorer Douglas MAWSON visited Heard Island in 1929. In 1947, the UK transferred the islands to Australia for its Antarctica research, but Australia closed the research station on Heard Island in 1954 when it opened a new research station on the Antarctic continent. McDonald Island has been an active volcano since it emerged from dormancy in 1992, and the island doubled in size after an eruption in 1996. In 1997, the islands were named a UNESCO World Heritage site. Populated by a large number of bird species, seals, and penguins, the islands are primarily used for research, with limited fishing permitted in the surrounding waters.",
+        "Location": "islands in the Indian Ocean, about two-thirds of the way from Madagascar to Antarctica",
+        "Terrain": "Heard Island - 80% ice-covered, bleak and mountainous, dominated by a large massif (Big Ben) and an active volcano (Mawson Peak); McDonald Islands - small and rocky",
+        "Area": "412 sq km",
+        "Population": "uninhabited"
+      }
+    },
+    "IMN": {
+      "sources": [
+        "europe/im.json"
+      ],
+      "fields": {
+        "Background": "The Isle of Man was part of the Norwegian Kingdom of the Hebrides until the 13th century, when it was ceded to Scotland. The isle came under English lordship in the 14th century before being purchased by the British Government in 1765. Current concerns include reviving the almost extinct Manx Gaelic language. The Isle of Man is a British Crown dependency, which makes it a self-governing possession of the British Crown that is not part of the UK. The UK Government, however, remains constitutionally responsible for its defense and international representation.",
+        "Location": "Western Europe, island in the Irish Sea, between Great Britain and Ireland",
+        "Terrain": "hills in north and south bisected by central valley",
+        "Area": "572 sq km",
+        "Population": "92,666 (2025 est.)",
+        "Languages": "English, Manx Gaelic (about 2% of the population has some knowledge)",
+        "Capital": "Douglas",
+        "Government type": "parliamentary democracy (Tynwald)",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 24 local authorities each hold elections"
+      }
+    },
+    "IOA": {
+      "sources": [
+        "australia-oceania/ck.json",
+        "australia-oceania/kt.json"
+      ],
+      "fields": {
+        "Background": "The mapped territory combines two Australian external territories in the eastern Indian Ocean: the Cocos (Keeling) Islands and Christmas Island.",
+        "Cocos (Keeling) Islands": "Two coral atolls lie southwest of Christmas Island.",
+        "Christmas Island": "The island lies south of Java. Its narrow coastal terraces rise to an inland plateau."
+      }
+    },
+    "IOT": {
+      "sources": [
+        "south-asia/io.json"
+      ],
+      "fields": {
+        "Background": "Formerly administered as part of the British Crown Colony of Mauritius, the British Indian Ocean Territory (BIOT) was established as an overseas territory of the UK in 1965. A number of the islands in the territory were later transferred to the Seychelles when it gained independence in 1976. Subsequently, BIOT has consisted of the six main island groups that make up the Chagos Archipelago. Only Diego Garcia, the largest and most southerly of the islands, is inhabited. It contains a joint UK-US naval support facility and hosts one of four dedicated ground antennas that assist in the operation of the Global Positioning System (GPS) navigation system -- the others are on Kwajalein (Marshall Islands); at Cape Canaveral, Florida (US); and on Ascension Island (Saint Helena, Ascension, and Tristan da Cunha). The US Air Force also operates a telescope array on Diego Garcia as part of the Ground-Based Electro-Optical Deep Space Surveillance System (GEODSS) for tracking orbital debris, which can be a hazard to spacecraft and astronauts.\n\nBetween 1967 and 1973, the former agricultural workers who lived on the islands were relocated, primarily to Mauritius but also to the Seychelles. Negotiations with the UK between 1971 and 1982 resulted in the establishment of a trust fund to compensate the displaced islanders, known as Chagossians. Beginning in 1998, the islanders pursued a series of lawsuits against the British Government, seeking further compensation and the right to return to the territory. British court rulings in 2006 and 2007 invalidated immigration policies that had excluded the islanders from the archipelago, but in 2008, the House of Lords -- the final court of appeal in the UK -- ruled in favor of the British Government by overturning the lower court rulings and finding no right of return for the Chagossians. In 2015, the Permanent Court of Arbitration unanimously held that the marine protected area that the UK declared around the Chagos Archipelago in 2010 violated the UN Convention on the Law of the Sea.\n\nIn 2019, the International Court of Justice ruled in an advisory opinion that Britain’s decolonization of Mauritius was not lawful because of continued Chagossian claims. A non-binding 2019 UN General Assembly vote demanded that Britain end its “colonial administration” of the Chagos Archipelago and that it be returned to Mauritius. On 22 May 2025, the United Kingdom and Mauritius signed an agreement that will lead to the transfer of sovereignty of the Chagos Archipelago to Mauritius. Under the agreement, the United Kingdom will lease Diego Garcia from Mauritius for 99 years and maintain full operational control of the joint UK-US military base.",
+        "Location": "archipelago in the Indian Ocean, south of India, about halfway between Africa and Indonesia",
+        "Terrain": "flat and low coral atolls (most areas do not exceed 2 m, or 6.6 ft, in elevation); sits atop the submarine volcanic Chagos-Laccadive Ridge",
+        "Area": "60 sq km",
+        "Population": "no permanent inhabitants",
+        "Capital": "administered from London; often regarded as being on Diego Garcia"
+      }
+    },
+    "JEY": {
+      "sources": [
+        "europe/je.json"
+      ],
+      "fields": {
+        "Background": "Jersey and the other Channel Islands represent the last remnants of the medieval Duchy of Normandy that held sway in both France and England. These islands were the only British soil that Germany occupied in World War II. The Bailiwick of Jersey is a British Crown dependency, which means that it is not part of the UK but is rather a self-governing possession of the British Crown. However, the UK Government is constitutionally responsible for its defense and international representation.",
+        "Location": "Western Europe, island in the English Channel, northwest of France",
+        "Terrain": "gently rolling plain with low, rugged hills along north coast",
+        "Area": "116 sq km",
+        "Population": "103,944 (2025 est.)",
+        "Languages": "English (official) 94.5%, Portuguese 4.6%, other 0.9% (includes French (official) and Jerriais)\n(2001 est.)",
+        "Capital": "Saint Helier",
+        "Government type": "parliamentary democracy (Assembly of the States of Jersey)",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 12 parishes; Grouville, Saint Brelade, Saint Clement, Saint Helier, Saint John, Saint Lawrence, Saint Martin, Saint Mary, Saint Ouen, Saint Peter, Saint Saviour, Trinity"
+      }
+    },
+    "KAB": {
+      "sources": [
+        "central-asia/kz.json"
+      ],
+      "fields": {
+        "Background": "The Soviet Union built the Baikonur Cosmodrome in Kazakhstan in the mid-1950s. Sputnik, the first successful artificial satellite, launched from this site in 1957.",
+        "Administration": "According to the archived Factbook, Russia leases and administers the launch complex through 2050."
+      }
+    },
+    "KAS": {
+      "sources": [
+        "south-asia/in.json",
+        "south-asia/pk.json"
+      ],
+      "fields": {
+        "Background": "Siachen Glacier lies in the Karakoram Range and forms part of the Kashmir dispute. India took control of the glacier in 1984. The archived India and Pakistan profiles describe military posts above 6,000 metres, where avalanches, exposure and altitude sickness pose serious hazards."
+      }
+    },
+    "MAC": {
+      "sources": [
+        "east-n-southeast-asia/mc.json"
+      ],
+      "fields": {
+        "Background": "Portuguese ships began arriving in 1513. In the 1550s, Portuguese paying tribute to China settled in Macau, which became the official entrepôt for all international trade with China and Japan and the first European settlement in the Far East. The first governor was appointed in the 17th century, but the Portuguese remained largely under the control of the Chinese. In the 1930s and ’40s Macau was declared a neutral territory during the Sino-Japanese War and World War II and became a refuge for both Chinese and Europeans. Portugal officially made Macau an overseas province in 1951.\n\nIn April 1987, Portugal and China reached an agreement to return Macau to Chinese rule in 1999, using the Hong Kong Joint Declaration between China and the UK as a model. In this agreement, China promised that, under its \"one country, two systems\" formula, China's political and economic system would not be imposed on Macau, and that Macau would enjoy a \"high degree of autonomy\" in all matters except foreign affairs and defense for the next 50 years. However, after China's multi-year crackdown against the pro-democracy movement in nearby Hong Kong, the governments of China and the Macau Special Administrative Region worked to limit Macau's political autonomy by suppressing opposition activity in the 2021 legislative elections.",
+        "Location": "Eastern Asia, bordering the South China Sea and China",
+        "Terrain": "generally flat",
+        "Area": "28 sq km",
+        "Population": "644,426 (2024 est.)",
+        "Government type": "executive-led limited democracy; a special administrative region of the People's Republic of China"
+      }
+    },
+    "MAF": {
+      "sources": [
+        "central-america-n-caribbean/rn.json"
+      ],
+      "fields": {
+        "Background": "Christopher COLUMBUS claimed Saint Martin for Spain in 1493, naming it after the feast day of St. Martin of Tours, but it was the Dutch who occupied the island in 1631 to exploit its salt deposits. The Spanish retook Saint Martin in 1633, but the Dutch continued to assert their claims. The Spanish finally relinquished the island to the French and Dutch, who divided it between themselves in 1648. The border frequently fluctuated over the next 200 years because of friction between the two countries, with the French eventually holding the greater portion of the island (about 61%).\n\nThe cultivation of sugarcane introduced African slavery to the island in the late 18th century; the practice was not abolished until 1848. The island became a free port in 1939, and the tourism industry was dramatically expanded during the 1970s and 1980s. In 2003, the populace of Saint Martin voted to secede from Guadeloupe, and in 2007, the northern portion of the island became a French overseas collectivity. In 2010, the southern Dutch portion of the island became the independent nation of Sint Maarten within the Kingdom of the Netherlands. In 2017, Hurricane Irma passed over the island of Saint Martin, causing extensive damage to roads, communications, electrical power, and housing; the UN estimated that 90% of the buildings were damaged or destroyed.",
+        "Location": "Caribbean, located in the Leeward Islands (northern) group; French part of the island of Saint Martin in the Caribbean Sea; Saint Martin lies east of the US Virgin Islands",
+        "Area": "50 sq km",
+        "Population": "33,093 (2025 est.)",
+        "Capital": "Marigot",
+        "Government type": "parliamentary democracy (Territorial Council); overseas collectivity of France"
+      }
+    },
+    "MNP": {
+      "sources": [
+        "australia-oceania/cq.json"
+      ],
+      "fields": {
+        "Background": "Austronesian people settled the Northern Mariana Islands around 1500 B.C. These people became the indigenous Chamorro and were influenced by later migrations, including Micronesians in the first century A.D. and island Southeast Asians around 900. Spanish explorer Ferdinand MAGELLAN sailed through the Mariana Islands in 1521, and Spain claimed them in 1565. Spain formally colonized the Mariana Islands in 1668 and administered the archipelago from Guam. Spain’s brutal repression of the Chamorro, along with new diseases and intermittent warfare, reduced the indigenous population by about 90% in the 1700s. With a similar dynamic occurring on Guam, Spain forced the Chamorro from the Northern Mariana Islands to resettle there. By the time they returned, many other Micronesians, including Chuukese and Yapese, had already settled on their islands.\n\nIn 1898, Spain ceded Guam to the US after the Spanish-American War but sold the Northern Mariana Islands to Germany under the German-Spanish Treaty of 1899. Germany administered the territory from German New Guinea but took a hands-off approach to day-to-day life. Following World War I, Japan administered the islands under a League of Nations mandate. Japan focused on sugar production and brought in thousands of Japanese laborers, who quickly outnumbered the Chamorro on the islands. During World War II, Japan invaded Guam from the Northern Mariana Islands and used Marianan Chamorro as translators with Guamanian Chamorro, creating friction between the two Chamorro communities that continues to this day. The US captured the Northern Mariana Islands in 1944 after the Battle of Saipan and later administered them as part of the Trust Territory of the Pacific Islands (TTPI).\n\nOn four occasions in the 1950s and 1960s, voters opted for integration with Guam, which Guam rejected in 1969. In 1978, the Northern Mariana Islands was granted self-governance separate from the rest of the TTPI, and in 1986, islanders were granted US citizenship, with the territory coming under US sovereignty as the Commonwealth of the Northern Mariana Islands (CNMI). In 2009, the CNMI became the final US territory to elect a nonvoting delegate to the US Congress.",
+        "Location": "Oceania, islands in the North Pacific Ocean, about three-quarters of the way from Hawaii to the Philippines",
+        "Terrain": "the southern islands in this north-south trending archipelago are limestone, with fringing coral reefs; the northern islands are volcanic, with active volcanoes on several islands",
+        "Area": "464 sq km",
+        "Population": "51,118 (2024 est.)",
+        "Languages": "Philippine languages 32.8%, Chamorro (official) 24.1%, English (official) 17%, other Pacific island languages 10.1% (includes Carolinian (official), Chinese 6.8%, other Asian languages 7.3%, other 1.9% (2010 est.)",
+        "Capital": "Saipan",
+        "Government type": "a commonwealth in political union with and under the sovereignty of the US; republican form of government with separate executive, legislative, and judicial branches",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 4 municipalities are considered second-order: Northern Islands, Rota, Saipan, Tinian"
+      }
+    },
+    "MSR": {
+      "sources": [
+        "central-america-n-caribbean/mh.json"
+      ],
+      "fields": {
+        "Background": "English and Irish colonists from St. Kitts first settled on Montserrat in 1632; the first African slaves arrived three decades later. The British and French fought for possession of the island for most of the 18th century, but it finally was confirmed as a British possession in 1783. The island's sugar plantation economy was converted to small farm landholdings in the mid-19th century. The Soufriere Hills Volcano erupted in 1995, devastating much of the island; two thirds of the population fled abroad. Montserrat has endured volcanic activity since, with the last eruption occurring in 2013.",
+        "Location": "Caribbean, island in the Caribbean Sea, southeast of Puerto Rico",
+        "Terrain": "volcanic island, mostly mountainous, with small coastal lowland",
+        "Area": "102 sq km",
+        "Population": "5,468 (2024 est.)",
+        "Languages": "English",
+        "Capital": "Plymouth\nPlymouth was abandoned in 1997 because of volcanic activity; interim government buildings have been built at Brades Estate, the de facto capital, at the northwest end of Montserrat",
+        "Government type": "parliamentary democracy; self-governing overseas territory of the UK",
+        "Administrative divisions": "3 parishes; Saint Anthony, Saint Georges, Saint Peter"
+      }
+    },
+    "NCL": {
+      "sources": [
+        "australia-oceania/nc.json"
+      ],
+      "fields": {
+        "Background": "The first humans settled in New Caledonia around 1600 B.C. The Lapita were skilled navigators, and evidence of their pottery around the Pacific has served as a guide for understanding human expansion in the region. Successive waves of migrants from other islands in Melanesia intermarried with the Lapita, giving rise to the Kanak ethnic group considered indigenous to New Caledonia. British explorer James COOK was the first European to visit New Caledonia in 1774, giving it the Latin name for Scotland. Missionaries first landed in New Caledonia in 1840. In 1853, France annexed New Caledonia to preclude any British attempt to claim the island. France declared it a penal colony in 1864 and sent more than 20,000 prisoners to New Caledonia in the ensuing three decades.\n\nNickel was discovered in 1864, and French prisoners were directed to mine it. France brought in indentured servants and enslaved labor from elsewhere in Southeast Asia to work the mines, blocking Kanaks from accessing the most profitable part of the local economy. In 1878, High Chief ATAI led a rebellion against French rule. The Kanaks were relegated to reservations, leading to periodic smaller uprisings and culminating in a large revolt in 1917 that colonial authorities brutally suppressed. During World War II, New Caledonia became an important base for Allied troops, and the US moved its South Pacific headquarters to the island in 1942. Following the war, France made New Caledonia an overseas territory and granted French citizenship to all inhabitants in 1953, thereby permitting the Kanaks to move off the reservations.\n\nThe Kanak nationalist movement began in the 1950s, but most voters chose to remain a territory in an independence referendum in 1958. The European population of New Caledonia boomed in the 1970s with a renewed focus on nickel mining, reigniting Kanak nationalism. Key Kanak leaders were assassinated in the early 1980s, leading to escalating violence and dozens of fatalities. The Matignon Accords of 1988 provided for a 10-year transition period. The Noumea Accord of 1998 transferred increasing governing responsibility from France to New Caledonia over a 20-year period and provided for three independence referenda. In the first held in 2018, voters rejected independence by 57% to 43%; in the second held in 2020, voters rejected independence 53% to 47%. In the third referendum held in 2021, voters rejected independence 96% to 4%; however, a boycott by key Kanak groups spurred challenges about the legitimacy of the vote. Pro-independence parties subsequently won a majority in the New Caledonian Government for the first time. France and New Caledonia officials remain in talks about the status of the territory.",
+        "Location": "Oceania, islands in the South Pacific Ocean, east of Australia",
+        "Terrain": "coastal plains with interior mountains",
+        "Area": "18,575 sq km",
+        "Population": "307,612 (2025 est.)",
+        "Capital": "Noumea",
+        "Government type": "parliamentary democracy (Territorial Congress); an overseas collectivity of France",
+        "Administrative divisions": "3 provinces; Province Iles (Islands Province), Province Nord (North Province), and Province Sud (South Province)"
+      }
+    },
+    "NFK": {
+      "sources": [
+        "australia-oceania/nf.json"
+      ],
+      "fields": {
+        "Background": "Polynesians lived on Norfolk Island between 1200 and 1500, but the remote island was uninhabited by the time British explorer James COOK landed on the island in 1774. Two British attempts at establishing the island as a penal colony (1788-1814 and 1825-55) were ultimately abandoned.\n\nIn 1856, almost 200 Pitcairn Islanders -- descendants of the Bounty mutineers and their Tahitian companions -- were relocated to Norfolk Island because of overcrowding on the Pitcairn Islands. Some returned to the Pitcairn Islands over the next few years, but most settled permanently on Norfolk Island and recreated their previous land tenure and governance structures. Norfolk Island retained a great degree of local control until 1897, when it became a dependency of New South Wales. During World War II, Norfolk Island was an airbase and an important refueling stop in the South Pacific. In 1976, an Australian judge recommended Norfolk Island be incorporated fully into Australia, which Norfolk Islanders rejected. After an appeal to the UN, Australia granted limited self-government to Norfolk Island in 1979.\n\nWith growing financial troubles during the 2000s, Australia abolished the Norfolk Island Legislative Assembly in 2015, reduced Norfolk Island’s autonomy in 2016, and suspended the local council in 2020. Most services are provided by a mix of the Australian Capital Territory and the states of New South Wales and Queensland. These moves were unpopular on Norfolk Island, which has sought to have its self-government restored and as of 2024, the Australian Government was working with Norfolk Island to establish a new local governing body.",
+        "Location": "Oceania, island in the South Pacific Ocean, east of Australia",
+        "Terrain": "volcanic island with mostly rolling plains",
+        "Area": "36 sq km",
+        "Population": "1,739 (2021)",
+        "Languages": "English (official) 44.9%, Norfolk (official, a mixture of 18th century English and ancient Tahitian) 40.3%, Fijian 1.8%, other 6.8%, unspecified 6.2% (2016 est.)",
+        "Capital": "Kingston",
+        "Government type": "administered as an overseas territory of Australia"
+      }
+    },
+    "PCN": {
+      "sources": [
+        "australia-oceania/pc.json"
+      ],
+      "fields": {
+        "Background": "Polynesians were the first settlers on the four tiny islands that are now called the Pitcairn Islands, but all four were uninhabited by the time Europeans discovered them in 1606. Pitcairn Island -- the only one now inhabited -- was rediscovered by a British explorer in 1767. In 1789, Fletcher CHRISTIAN led a mutiny on the HMS Bounty, and after several months of searching for Pitcairn Island, he landed on it with eight other mutineers and their Tahitian companions. They lived in isolation and evaded detection by English authorities until 1808, when only one man, 10 women, and 23 children remained. In 1831, with the population of 87 proving too big for the island, the British attempted to move all the islanders to Tahiti, but they were soon returned to Pitcairn Island. The island became an official British colony in 1838, and in 1856, the British again determined that the population of 193 was too high and relocated all the residents to Norfolk Island. Several families returned in 1858 and 1864, bringing the island’s population to 43, and almost all of the island’s current population are descendants of these returnees.\n\nThe UK annexed the nearby uninhabited islands of Henderson, Oeno, and Ducie in 1902 and incorporated them into the Pitcairn Islands colony in 1938. The population peaked at 233 in 1937 as outmigration, primarily to New Zealand, has since thinned the population. Only two children were born between 1986 and 2012, and in 2005, a couple became the first outsiders to obtain citizenship in more than a century. Since 2013, the Pitcairn Islands has tried to attract new migrants but has had no applicants because it requires prospective migrants to front significant sums of money and prohibits employment during a two-year trial period, at which point the local council can deny long-term resident status.",
+        "Location": "Oceania, islands in the South Pacific Ocean, about midway between Peru and New Zealand",
+        "Terrain": "rugged volcanic formation; rocky coastline with cliffs",
+        "Area": "47 sq km",
+        "Population": "50 (2025 est.)",
+        "Languages": "English (official), Pitkern (mixture of an 18th century English dialect and a Tahitian dialect)",
+        "Capital": "Adamstown",
+        "Government type": "parliamentary democracy"
+      }
+    },
+    "PGA": {
+      "sources": [
+        "east-n-southeast-asia/pg.json"
+      ],
+      "fields": {
+        "Background": "The Spratly Islands consist of more than 100 small islands or reefs surrounded by rich fishing grounds -- and potentially by gas and oil deposits. China, Taiwan, and Vietnam all claim the islands in their entirety, while portions are claimed by Malaysia and the Philippines. Around 70 disputed islets and reefs in the Spratly Islands are occupied by China, Malaysia, the Philippines, Taiwan, and Vietnam. Since 1985, Brunei has claimed a continental shelf that overlaps a southern reef but has not made any formal claim to the reef. Brunei claims an exclusive economic zone over this area.",
+        "Location": "Southeastern Asia, group of reefs and islands in the South China Sea, about two-thirds of the way from southern Vietnam to the southern Philippines",
+        "Terrain": "small, flat islands, islets, cays, and reefs",
+        "Area": "5 sq km less than",
+        "Population": "no permanent inhabitants"
+      }
+    },
+    "PRI": {
+      "sources": [
+        "central-america-n-caribbean/rq.json"
+      ],
+      "fields": {
+        "Background": "Populated for centuries by aboriginal peoples, Puerto Rico was claimed by the Spanish Crown in 1493 after Christopher COLUMBUS' second voyage to the Americas. In 1898, after 400 years of colonial rule that saw the indigenous population nearly exterminated and African slave labor introduced, Puerto Rico was ceded to the US as a result of the Spanish-American War. Puerto Ricans were granted US citizenship in 1917. Popularly elected governors have served since 1948. In 1952, a constitution was enacted that provided for internal self-government. In plebiscites held in 1967, 1993, and 1998, voters chose not to alter the existing political status with the US, but the results of a 2012 vote left open the possibility of American statehood. A referendum held in late 2020 showed a narrow preference for statehood.\n\nEconomic recession on the island has led to a net population loss since about 2005, as large numbers of residents moved to the US mainland. In 2017, Hurricane Maria was the worst storm to hit the island in eight decades, and damage was estimated in the tens of billions of dollars.",
+        "Location": "Caribbean, island between the Caribbean Sea and the North Atlantic Ocean, east of the Dominican Republic",
+        "Terrain": "mostly mountains with coastal plain in north; precipitous mountains to the sea on west coast; sandy beaches along most coastal areas",
+        "Area": "9,104 sq km",
+        "Population": "2,984,841 (2025 est.)",
+        "Capital": "San Juan",
+        "Government type": "unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches; note - reference Puerto Rican Federal Relations Act, 2 March 1917, as amended by Public Law 600, 3 July 1950",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 78 municipalities (municipios, singular - municipio) are considered second-order: Adjuntas, Aguada, Aguadilla, Aguas Buenas, Aibonito, Anasco, Arecibo, Arroyo, Barceloneta, Barranquitas, Bayamon, Cabo Rojo, Caguas, Camuy, Canovanas, Carolina, Catano, Cayey, Ceiba, Ciales, Cidra, Coamo, Comerio, Corozal, Culebra, Dorado, Fajardo, Florida, Guanica, Guayama, Guayanilla, Guaynabo, Gurabo, Hatillo, Hormigueros, Humacao, Isabela, Jayuya, Juana Diaz, Juncos, Lajas, Lares, Las Marias, Las Piedras, Loiza, Luquillo, Manati, Maricao, Maunabo, Mayaguez, Moca, Morovis, Naguabo, Naranjito, Orocovis, Patillas, Penuelas, Ponce, Quebradillas, Rincon, Rio Grande, Sabana Grande, Salinas, San German, San Juan, San Lorenzo, San Sebastian, Santa Isabel, Toa Alta, Toa Baja, Trujillo Alto, Utuado, Vega Alta, Vega Baja, Vieques, Villalba, Yabucoa, Yauco"
+      }
+    },
+    "PYF": {
+      "sources": [
+        "australia-oceania/fp.json"
+      ],
+      "fields": {
+        "Background": "French Polynesia consists of five archipelagos -- the Austral Islands, the Gambier Islands, the Marquesas Islands, the Society Islands, and the Tuamotu Archipelago. The Marquesas were first settled around 200 B.C. and the Society Islands around A.D. 300. Raiatea in the Society Islands became a center for religion and culture. Exploration of the other islands emanated from Raiatea, and by 1000, there were small permanent settlements in all the island groups. Ferdinand MAGELLAN was the first European to see the islands of French Polynesia in 1520. In 1767, British explorer Samuel WALLIS was the first European to visit Tahiti, followed by French navigator Louis Antoine de BOUGAINVILLE in 1768 and British explorer James COOK in 1769. King POMARE I united Tahiti and surrounding islands into the Kingdom of Tahiti in 1788. Protestant missionaries arrived in 1797, and POMARE I’s successor converted in the 1810s, along with most Tahitians. In the 1830s, Queen POMARE IV refused to allow French Catholic missionaries to operate, leading France to declare a protectorate over Tahiti and fight the French-Tahitian War of the 1840s in an attempt to annex the islands.\n\nIn 1880, King POMARE V ceded Tahiti and its possessions to France, changing its status into a colony. France then claimed the Gambier Islands and Tuamotu Archipelago and by 1901 had incorporated all five island groups into its establishments in Oceania. A Tahitian nationalist movement formed in 1940, leading France to grant French citizenship to the islanders in 1946 and change it to an overseas territory. In 1957, the islands’ name was changed to French Polynesia, and the following year, 64% of voters chose to stay part of France when they approved a new constitution. Uninhabited Mururoa Atoll was established as a French nuclear test site in 1962, and tests were conducted between 1966 and 1992 (underground beginning in 1975). France also conducted tests at Fangataufa Atoll, including its last nuclear test in 1996.\n\nFrance granted French Polynesia partial internal autonomy in 1977 and expanded autonomy in 1984. French Polynesia was converted into an overseas collectivity in 2003 and renamed an overseas territory in 2004. Pro-independence politicians won a surprise majority in local elections that same year, but in subsequent elections, they have been relegated to a vocal minority. In 2013, French Polynesia was relisted on the UN List of Non-Self-Governing Territories.",
+        "Location": "Oceania, five archipelagoes (Archipel des Tuamotu, Iles Gambier, Iles Marquises, Iles Tubuai, Society Islands) in the South Pacific Ocean about halfway between South America and Australia",
+        "Terrain": "mixture of rugged high islands and low islands with reefs",
+        "Area": "4,167 sq km (118 islands and atolls; 67 are inhabited)",
+        "Population": "305,507 (2025 est.)",
+        "Capital": "Papeete (located on Tahiti)",
+        "Government type": "parliamentary democracy (Assembly of French Polynesia); an overseas collectivity of France",
+        "Administrative divisions": "5 administrative subdivisions (subdivisions administratives, singular - subdivision administrative): Iles Australes (Austral Islands), Iles du Vent (Windward Islands), Iles Marquises (Marquesas Islands), Iles Sous-le-Vent (Leeward Islands), Iles Tuamotu-Gambier"
+      }
+    },
+    "SGS": {
+      "sources": [
+        "south-america/sx.json"
+      ],
+      "fields": {
+        "Background": "South Georgia and the South Sandwich Islands lie approximately 1,000 km east of the Falkland Islands and have been under British administration since 1908 -- except for a brief period in 1982 when Argentina occupied them. Grytviken, on South Georgia, was a 19th- and early 20th-century whaling station. Famed explorer Ernest SHACKLETON stopped there in 1914 en route to his ill-fated attempt to cross Antarctica on foot. He returned some 20 months later with a few companions in a small boat and arranged a successful rescue for the rest of his crew, which was stranded off the Antarctic Peninsula. He died in 1922 on a subsequent expedition and is buried in Grytviken. Today, the station houses scientists from the British Antarctic Survey. Recognizing the importance of preserving the marine stocks in adjacent waters, the UK extended the exclusive fishing zone in 1993, from 12 nm to 200 nm around each island.",
+        "Location": "Southern South America, islands in the South Atlantic Ocean, east of the tip of South America",
+        "Terrain": "most of the islands are rugged and mountainous rising steeply from the sea; South Georgia is largely barren with steep, glacier-covered mountains; the South Sandwich Islands are of volcanic origin with some active volcanoes",
+        "Area": "3,903 sq km",
+        "Population": "no permanent inhabitants"
+      }
+    },
+    "SHN": {
+      "sources": [
+        "africa/sh.json"
+      ],
+      "fields": {
+        "Background": "Saint Helena is a British Overseas Territory off the coast of Africa in the South Atlantic Ocean, and it consists of Saint Helena, Ascension Island, and the island group of Tristan da Cunha.\n\nSaint Helena: The island was uninhabited when the Portuguese first discovered it in 1502, and the British garrisoned troops on Saint Helena during the 17th century. It acquired fame as the place of Napoleon BONAPARTE's exile from 1815 until his death in 1821, but its importance as a port of call declined after the opening of the Suez Canal in 1869. During the Anglo-Boer War in South Africa, several thousand Boer prisoners were confined on the island between 1900 and 1903.\n\nSaint Helena is one of the most remote populated places in the world. The British Government committed to building an airport on Saint Helena in 2005. After more than a decade of delays and construction, a commercial air service to South Africa via Namibia was inaugurated in 2017. The weekly service to Saint Helena from Johannesburg via Windhoek in Namibia takes just over six hours (including the refueling stop in Windhoek) and replaces the mail ship that had made a five-day journey to the island every three weeks.\n\nAscension Island: This barren and uninhabited island was discovered and named by the Portuguese in 1503. The British garrisoned the island in 1815 to prevent a rescue of NAPOLEON from Saint Helena. It served as a provisioning station for the Royal Navy's West Africa Squadron on anti-slavery patrol. The island remained under Admiralty control until 1922, when it became a dependency of Saint Helena. During World War II, the UK permitted the US to construct an airfield on Ascension in support of transatlantic flights to Africa and anti-submarine operations in the South Atlantic. In the 1960s, the island became an important space tracking station for the US. In 1982, Ascension was an essential staging area for British forces during the Falklands War. It remains a critical refueling point in the air-bridge from the UK to the South Atlantic.\n\nThe island hosts one of four dedicated ground antennas that assist in the operation of the Global Positioning System (GPS) navigation system -- the others are on Diego Garcia (British Indian Ocean Territory), Kwajalein (Marshall Islands), and at Cape Canaveral, Florida (US). NASA and the US Air Force also operate a Meter-Class Autonomous Telescope (MCAT) on Ascension as part of the deep space surveillance system for tracking orbital debris, which can be a hazard to spacecraft and astronauts.\n\nTristan da Cunha: The island group consists of Tristan da Cunha, Nightingale, Inaccessible, and Gough Islands. Tristan da Cunha, named after its Portuguese discoverer (1506), was garrisoned by the British in 1816 to prevent any attempt to rescue NAPOLEON from Saint Helena. Gough and Inaccessible Islands have been designated World Heritage Sites. South Africa leases a site for a meteorological station on Gough Island.",
+        "Location": "islands in the South Atlantic Ocean, about midway between South America and Africa; Ascension Island lies 1,300 km (800 mi) northwest of Saint Helena; Tristan da Cunha lies 4,300 km (2,700 mi) southwest of Saint Helena",
+        "Terrain": "the islands of this group are of volcanic origin associated with the Atlantic Mid-Ocean Ridge\nSaint Helena: rugged, volcanic; small scattered plateaus and plains\nAscension: surface covered by lava flows and cinder cones of 44 dormant volcanoes; terrain rises to the east\nTristan da Cunha: sheer cliffs line the coastline of the nearly circular island; the flanks of the central volcanic peak are deeply dissected; narrow coastal plain lies between The Peak and the coastal cliffs",
+        "Area": "394 sq km",
+        "Population": "7,943 (2024 est.)",
+        "Languages": "English",
+        "Capital": "Jamestown",
+        "Government type": "parliamentary democracy",
+        "Administrative divisions": "3 administrative areas; Ascension, Saint Helena, Tristan da Cunha"
+      }
+    },
+    "SOL": {
+      "sources": [
+        "africa/so.json"
+      ],
+      "fields": {
+        "Background": "British Somaliland became independent in June 1960 and joined the former Italian Somaliland to form the Republic of Somalia. During the breakdown of Somalia's central government, Somaliland established a separate administration in the northwest."
+      }
+    },
+    "SPM": {
+      "sources": [
+        "north-america/sb.json"
+      ],
+      "fields": {
+        "Background": "First settled by the French in the early 17th century, Saint Pierre and Miquelon are the sole remaining vestige of France's once vast North American possessions. They attained the status of an overseas collectivity in 2003.",
+        "Location": "Northern North America, islands in the North Atlantic Ocean, south of Newfoundland (Canada)",
+        "Terrain": "mostly barren rock",
+        "Area": "242 sq km",
+        "Population": "5,070 (2025 est.)",
+        "Capital": "Saint-Pierre",
+        "Government type": "parliamentary democracy (Territorial Council); overseas collectivity of France",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 2 communes are considered second-order: Saint Pierre, Miquelon"
+      }
+    },
+    "SXM": {
+      "sources": [
+        "central-america-n-caribbean/nn.json"
+      ],
+      "fields": {
+        "Background": "Christopher COLUMBUS claimed Saint Martin for Spain in 1493, naming it after the feast day of St. Martin of Tours, but it was the Dutch who occupied the island in 1631 to exploit its salt deposits. The Spanish retook Saint Martin in 1633, but the Dutch continued to assert their claims. The Spanish finally relinquished the island to the French and Dutch, who divided it between themselves in 1648. The border frequently fluctuated over the next 200 years because of friction between the two countries, with the Dutch eventually holding the smaller portion of the island (about 39%) and adopting the Dutch spelling of the island's name for their territory.\n\nThe establishment of cotton, tobacco, and sugar plantations dramatically expanded African slavery on the island in the 18th and 19th centuries; the practice was not abolished in the Dutch half until 1863. The island's economy declined until 1939 when it became a free port; the tourism industry was dramatically expanded beginning in the 1950s. In 1954, Sint Maarten and several other Dutch Caribbean possessions became part of the Kingdom of the Netherlands as the Netherlands Antilles. In a 2000 referendum, the citizens of Sint Maarten voted to become a self-governing country within the Kingdom of the Netherlands, effective in 2010. In 2017, Hurricane Irma hit Saint Martin/Sint Maarten, causing extensive damage to roads, communications, electrical power, and housing; the UN estimated that 90% of the buildings were damaged or destroyed.",
+        "Location": "Caribbean, located in the Leeward Islands (northern) group; Dutch part of the island of Saint Martin in the Caribbean Sea; Sint Maarten lies east of the US Virgin Islands",
+        "Terrain": "low, hilly terrain, volcanic origin",
+        "Area": "34 sq km",
+        "Population": "46,738 (2025 est.)",
+        "Languages": "English (official) 67.5%, Spanish 12.9%, Creole 8.2%, Dutch (official) 4.2%, Papiamento (a Spanish-Portuguese-Dutch-English dialect) 2.2%, French 1.5%, other 3.5% (2001 est.)",
+        "Capital": "Philipsburg",
+        "Government type": "parliamentary democracy under a constitutional monarchy"
+      }
+    },
+    "TCA": {
+      "sources": [
+        "central-america-n-caribbean/tk.json"
+      ],
+      "fields": {
+        "Background": "The islands were part of the UK's Jamaican colony until 1962, when they assumed the status of a separate Crown colony upon Jamaica's independence. The governor of The Bahamas oversaw affairs from 1965 to 1973. With Bahamian independence, the islands received a separate governor in 1973. Although independence was agreed upon for 1982, the policy was reversed, and the islands remain a British overseas territory. Grand Turk Island suffered extensive damage from Hurricane Maria in 2017.",
+        "Location": "two island groups in the North Atlantic Ocean, southeast of The Bahamas, north of Haiti; note - although the Turks and Caicos Islands do not border the Caribbean Sea, geopolitically they are often designated as being Caribbean",
+        "Terrain": "low, flat limestone; extensive marshes and mangrove swamps",
+        "Area": "948 sq km",
+        "Population": "60,439 (2024 est.)",
+        "Languages": "English (official)",
+        "Capital": "Grand Turk (Cockburn Town)",
+        "Government type": "parliamentary democracy"
+      }
+    },
+    "UMI": {
+      "sources": [
+        "australia-oceania/um.json",
+        "australia-oceania/wq.json",
+        "central-america-n-caribbean/bq.json"
+      ],
+      "fields": {
+        "Background": "The map groups small United States possessions in the Pacific and Caribbean.",
+        "Pacific Ocean": "The Factbook groups Baker, Howland, Jarvis, Johnston, Kingman Reef, Midway and Palmyra as the United States Pacific Island Wildlife Refuges. Wake Island has its own Factbook profile.",
+        "Caribbean Sea": "Navassa Island lies between Haiti and Jamaica and has its own Factbook profile."
+      }
+    },
+    "USG": {
+      "sources": [
+        "north-america/us.json",
+        "central-america-n-caribbean/cu.json"
+      ],
+      "fields": {
+        "Background": "Guantánamo Bay Naval Base is a United States naval base on land leased from Cuba. The archived Factbook gives the base boundary as 28.5 km."
+      }
+    },
+    "VGB": {
+      "sources": [
+        "central-america-n-caribbean/vi.json"
+      ],
+      "fields": {
+        "Background": "First inhabited by Arawak and later by Carib Indians, the Virgin Islands were settled by the Dutch in 1648 and then annexed by the English in 1672. The islands were part of the British colony of the Leeward Islands (1872-1960); they were granted autonomy in 1967. The economy is closely tied to the larger and more populous US Virgin Islands to the west, and the US dollar is the legal currency. In 2017, Hurricane Irma devastated the island of Tortola. An estimated 80% of residential and business structures were destroyed or damaged, communications disrupted, and local roads rendered impassable.",
+        "Location": "Caribbean, between the Caribbean Sea and the North Atlantic Ocean, east of Puerto Rico",
+        "Terrain": "coral islands relatively flat; volcanic islands steep, hilly",
+        "Area": "151 sq km",
+        "Population": "40,102 (2024 est.)",
+        "Languages": "English (official), Virgin Islands Creole",
+        "Capital": "Road Town",
+        "Government type": "Overseas Territory of the UK with limited self-government; parliamentary democracy"
+      }
+    },
+    "VIR": {
+      "sources": [
+        "central-america-n-caribbean/vq.json"
+      ],
+      "fields": {
+        "Background": "The Danes secured control over the southern Virgin Islands of Saint Thomas, Saint John, and Saint Croix during the 17th and early 18th centuries. Sugarcane, produced by African slave labor, drove the islands' economy during the 18th and early 19th centuries. In 1917, the US purchased the Danish holdings, which had been in economic decline since the abolition of slavery in 1848. In 2017, Hurricane Irma passed over the northern Virgin Islands of Saint Thomas and Saint John and inflicted severe damage to structures, roads, the airport on Saint Thomas, communications, and electricity. Less than two weeks later, Hurricane Maria passed over the island of Saint Croix in the southern Virgin Islands, inflicting considerable damage with heavy winds and flooding rains.",
+        "Location": "Caribbean, islands between the Caribbean Sea and the North Atlantic Ocean, east of Puerto Rico",
+        "Terrain": "mostly hilly to rugged and mountainous with little flat land",
+        "Area": "1,910 sq km",
+        "Population": "103,792 (2025 est.)",
+        "Languages": "English 71.6%, Spanish or Spanish Creole 17.2%, French or French Creole 8.6%, other 2.5% (2010 est.)",
+        "Capital": "Charlotte Amalie",
+        "Government type": "unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches",
+        "Administrative divisions": "no first-order administrative divisions as defined by the US government, but 3 islands are considered second-order: Saint Croix, Saint John, Saint Thomas"
+      }
+    },
+    "WLF": {
+      "sources": [
+        "australia-oceania/wf.json"
+      ],
+      "fields": {
+        "Background": "Around 800 B.C., the first settlers arrived on the islands of Wallis and Futuna, which are a natural midpoint between Fiji and Samoa. Around A.D. 1500, Tongans invaded Wallis, and a chiefdom system resembling Tonga’s formal hierarchy developed on the island. Tongans attempted to settle Futuna but were repeatedly rebuffed. Samoans settled Futuna in the 1600s, and a slightly less centralized chiefdom system formed. Dutch explorers were the first Europeans to see the islands in 1616, followed intermittently by other Europeans, including British explorer Samuel WALLIS in 1767. French Catholic missionaries were the first Europeans to permanently settle Wallis and Futuna in 1837, and they converted most of the population of both islands by 1846. The missionaries and newly converted King LAVELUA of Uvea on Wallis asked France for a protectorate in 1842 following a local rebellion. France agreed, although the protectorate status would not be ratified until 1887. In 1888, King MUSULAMU of Alo and King TAMOLE of Sigave, both on Futuna, signed a treaty establishing a French protectorate; the Wallis and Futuna protectorate was integrated into the territory of New Caledonia the same year. France renegotiated the terms of the protectorate with the territory’s three kings in 1910, expanding French authority.\n\nWallis and Futuna was the only French colony to side with the Vichy regime during World War II, until the arrival of Free French and US troops in 1942. In 1959, inhabitants of the islands voted to separate from New Caledonia, becoming a French overseas territory in 1961. Despite the split, a significant Wallisian and Futunan community still lives in New Caledonia. In 2003, Wallis and Futuna became a French overseas collectivity. The islands joined the Pacific Islands Forum as an associate member in 2018, two years after France’s other Pacific territories became full members of the organization.",
+        "Location": "Oceania, islands in the South Pacific Ocean, about two-thirds of the way from Hawaii to New Zealand",
+        "Terrain": "volcanic origin; low hills",
+        "Area": "142 sq km",
+        "Population": "15,998 (2025 est.)",
+        "Languages": "Wallisian (indigenous Polynesian language) 58.9%, Futunian 30.1%, French (official) 10.8%, other 0.2% (2003 est.)",
+        "Capital": "Mata-Utu (on Ile Uvea)",
+        "Government type": "parliamentary democracy (Territorial Assembly); overseas collectivity of France",
+        "Administrative divisions": "3 administrative precincts (circonscriptions, singular - circonscription) Alo, Sigave, Uvea"
+      }
+    },
+    "WSB": {
+      "sources": [
+        "europe/ax.json"
+      ],
+      "fields": {
+        "Background": "By terms of the 1960 Treaty of Establishment that created the independent Republic of Cyprus, the UK retained full sovereignty and jurisdiction over two areas of almost 254 square kilometers - Akrotiri and Dhekelia. The southernmost and smaller of the two is the Akrotiri Sovereign Base Area, which is also referred to as the Western Sovereign Base Area.",
+        "Location": "Eastern Mediterranean, peninsula on the southwest coast of Cyprus",
+        "Capital": "Episkopi Cantonment (base administrative center for Akrotiri and Dhekelia)"
+      }
+    }
+  }
+}

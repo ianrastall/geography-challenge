@@ -1,0 +1,8 @@
+/build/
+/dist/
+__pycache__/
+
+# Local source exports and reference art
+/*.lua
+/svg/
+/unity-spark-asia/

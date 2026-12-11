@@ -1,0 +1,63 @@
+# Geography Challenge map data
+
+[World TopoJSON](world.topo.json) supplies the desktop world map. [Europe TopoJSON](europe.topo.json) supplies the eight reviewed regional quiz layers and preserves the 47 country and context features from the original prototype. The [division directory](divisions) contains the additional country-level division layers.
+
+Each border segment has one entry in `arcs`. Adjacent territories reference the same entry in opposite directions. The `coverage-*` objects define the approved footprint for each layer, including any intentional exclusions. Use the layer's polygons for fills, hit testing, and highlighting, and draw its border lines once.
+
+## Validate and export
+
+Run from the repository root with Python 3.12.
+
+```sh
+python -m pip install -r tools/requirements-map.txt
+python tools/map_topology.py check
+python tools/map_topology.py --map map_data/divisions check
+python tools/map_topology.py geojson countries > europe-fills.geojson
+python tools/map_topology.py borders countries > europe-borders.geojson
+```
+
+Use UTF-8 when redirecting output. Windows PowerShell 5.1 writes UTF-16 with `>`, so pipe through `Set-Content -Encoding utf8` there. The `check` command lists layers for single files and reports aggregate counts for directories. GitHub Actions runs the regression tests and validates the world, reviewed Europe, and worldwide division maps on pushes and pull requests.
+
+## Worldwide administrative divisions
+
+Each file in `map_data/divisions` contains one country's named divisions and a coverage footprint. Shared borders are stored once inside each layer. The footprint follows the source divisions, including their coastlines and exclusions. The game's separately generalized world map supplies the national boundaries.
+
+The starter data comes from Natural Earth's 1:10m Admin 1 release 5.1.1. Countries need at least two mapped, named divisions to get a layer in this import. Whole-country placeholders and unnamed areas are filtered out. The source varies by country in the date and level of its boundaries. For example, Kenya's layer shows its former provinces.
+
+The desktop build reads optional blurbs from `map_data/division-blurbs.json`. Use a UTF-8 JSON object with each value containing the blurb text. Each key can be the feature's `division_code` from the topology or the displayed `Country / Division` pair, such as `Japan / Tokyo`. Use `\n\n` in a string to separate paragraphs. These blurbs can be added without editing the map geometry.
+
+The first set of division cards covers Canada, Brazil, and South Africa. The cards summarize geography, capitals, and history. [Discover Canada](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-regions.html) · [IBGE political maps](https://www.ibge.gov.br/en/geosciences/full-list-geosciences/18972-political-maps.html) · [IBGE national atlas](https://www.ibge.gov.br/geociencias/atlas/nacional/16360-atlas-nacional-do-brasil.html) · [South African Government provincial profiles](https://www.gov.za/about-sa/south-africas-provinces)
+
+To recreate the starter layers, install `tools/requirements-world.txt` and run the importer with the original Natural Earth Admin 1 archive. Use `--output` to generate into a separate directory for comparison before replacing edited layers.
+
+```sh
+python -m pip install -r tools/requirements-world.txt
+python tools/seed_world_divisions.py path/to/ne_10m_admin_1_states_provinces.zip
+```
+
+## Add or edit a map
+
+Edit a shared arc once so both territories receive the same change. Validation rejects invalid rings, overlapping polygons, mismatched boundary segments, gaps or additions relative to the approved footprint, and country capital pins outside their polygons. The guarantee applies to the geometry within each layer and its approved footprint. Geographic choices such as coastline accuracy, omitted islands, and disputed boundaries still depend on the source data.
+
+To add a layer from another dataset, supply a GeoJSON FeatureCollection of edge-matched polygons and a separate approved coverage geometry. Each feature needs a unique `properties.name`. The coverage file is a GeoJSON Polygon or MultiPolygon geometry with intentional holes retained.
+
+```sh
+python tools/map_topology.py --map map_data/asia.topo.json pack countries asia-countries.geojson asia-coverage.geojson
+```
+
+For the Europe conversion, overlapping fills were resolved in favor of the smaller territory so enclaves remain separate. The existing regional outlines marked out Schelten but omitted its land from the Bern feature. The import assigns that area to Bern. The Elbe estuary and San Marino remain exclusions in their respective regional layers.
+
+## Factbook cards
+
+`factbook-cards.json` adds Learn profiles for world map entries without a Markdown study card. It contains selected text fields from 42 profiles and nine short contextual cards based on related entries. The original written cards take priority. The new cards are packaged offline and labeled as archived in the game.
+
+The file uses the world map's `code` values as keys. Each card's `sources` lists its source paths in the pinned Factbook JSON snapshot. Figures retain their source dates where supplied. [Pinned Factbook JSON snapshot](https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b) · [CC0 dedication](https://github.com/factbook/factbook.json/blob/master/LICENSE.md)
+
+Bajo Nuevo Bank, Bir Tawil, Brazilian Island, Scarborough Reef, Serranilla Bank, and the Southern Patagonian Ice Field use the basic map reference card.
+
+## Data credits
+
+- Worldwide division boundaries and names come from [Natural Earth Admin 1](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/), released into the [public domain](https://www.naturalearthdata.com/about/terms-of-use/).
+- Monaco land border and coastline adapted from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [relation 2220322](https://www.openstreetmap.org/relation/2220322), under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). Monaco's capital point comes from [GeoNames](https://www.geonames.org/2993458/monaco.html).
+- Vatican City outline adapted from [geoBoundaries](https://www.geoboundaries.org/api/current/gbOpen/VAT/ADM0/). Tagus coastline adapted from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/).
+- Schelten's assignment was checked against the [Canton of Bern](https://www.beinfo.sites.be.ch/de/start/rubriken/zubesuch/zubesuch-202407-Schelten.html).

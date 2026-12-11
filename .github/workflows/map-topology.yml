@@ -1,0 +1,21 @@
+name: Map topology
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r tools/requirements-map.txt
+      - run: python -m unittest discover -s tests
+      - name: Validate map data
+        run: |
+          python tools/map_topology.py --map map_data check
+          python tools/map_topology.py --map map_data/divisions check
