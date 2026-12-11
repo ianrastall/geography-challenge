@@ -39,7 +39,7 @@ namespace fs = std::filesystem;
 constexpr int idScope = 100, idMode = 101, idSearch = 102, idResults = 103;
 constexpr int idNext = 104, idZoomIn = 105, idZoomOut = 106, idFit = 107, idPlace = 108;
 constexpr int idScopePlace = 109, idDivision = 110, idPicker = 111, idRandom = 112;
-constexpr int idCredits = 113;
+constexpr int idCredits = 113, idCapitalLocation = 114;
 constexpr int idChoice = 120;
 constexpr UINT_PTR idCamera = 1;
 constexpr int mapTop = 122;
@@ -177,7 +177,7 @@ public:
             const auto previous = selected_;
             clicked(idRandom, BN_CLICKED);
             expect(selected_ && selected_ != previous && layer().places[*selected_].authored &&
-                layer().places[*selected_].focus.center().x == center_.x,
+                std::abs(layer().places[*selected_].focus.center().x - center_.x) < .01f,
                 "Random country did not select and frame a different study card");
         }
         chooseScope(ScopeKind::continents);
@@ -197,10 +197,13 @@ public:
         chooseScope(ScopeKind::world);
         auto cameraAtTarget = [&] {
             expect(camera_.has_value(), "Quiz did not frame its revealed place");
-            const auto location = layer().places[round_.target()].focus.center();
+            const auto& target = layer().places[round_.target()].focus;
+            const auto location = target.center();
             advanceCamera(camera_->started + 260);
             expect(std::abs(std::remainder(center_.x - location.x, 360.f)) < .01f &&
                 std::abs(center_.y - location.y) < .01f, "Quiz camera stopped away from its target");
+            expect(viewWidth_ >= target.width() * 2.25f && viewHeight_ >= target.height() * 2.25f,
+                "Quiz zoom lost the surroundings of the highlighted place");
         };
         for (Mode mode : {Mode::locate, Mode::capitals, Mode::flags}) {
             setMode(mode);
@@ -270,11 +273,12 @@ public:
             previousRight = position.right;
         }
         layout(client.right, client.bottom);
-        for (const auto& [country, division, total] : {
-                std::tuple{L"Japan", L"Tokyo", 47}, std::tuple{L"United States of America", L"California", 51},
-                std::tuple{L"Brazil", L"São Paulo", 27}, std::tuple{L"South Africa", L"Gauteng", 9},
-                std::tuple{L"Canada", L"Ontario", 13}, std::tuple{L"Fiji", L"Rotuma", 5},
-                std::tuple{L"Kenya", L"Mombasa", 47}}) {
+        for (const auto& [country, division, total, centres] : {
+                std::tuple{L"Japan", L"Tokyo", 47, 47}, std::tuple{L"United States of America", L"California", 51, 51},
+                std::tuple{L"Brazil", L"São Paulo", 27, 27}, std::tuple{L"South Africa", L"Gauteng", 9, 9},
+                std::tuple{L"Canada", L"Ontario", 13, 13}, std::tuple{L"Fiji", L"Rotuma", 5, 0},
+                std::tuple{L"Kenya", L"Mombasa", 47, 47}, std::tuple{L"Mexico", L"Ciudad de México", 32, 32},
+                std::tuple{L"Argentina", L"Río Negro", 24, 24}, std::tuple{L"Australia", L"Jervis Bay Territory", 10, 9}}) {
             pickCountry(country);
             expect(IsWindowEnabled(divisionBox_), "Country division picker was disabled");
             openPicker(Picker::division);
@@ -286,6 +290,10 @@ public:
                 expect(scope_.extent.width() < 20 && std::abs(center_.x) > 170,
                     "Fiji's divisions were split by the antimeridian");
             }
+            const auto mappedCentres = std::count_if(layer().places.begin(), layer().places.end(), [](const Place& place) {
+                return !place.capital.empty() && place.hasPin() && place.contains(place.capitalPosition);
+            });
+            expect(mappedCentres == centres, "A verified administrative centre is missing or outside its division");
             openPicker(Picker::division);
             const auto row = SendMessageW(picker_, LB_FINDSTRINGEXACT, -1, reinterpret_cast<LPARAM>(division));
             expect(row != LB_ERR, "Division missing from the selector");
@@ -293,11 +301,31 @@ public:
             expect(layer().regional && visible_.size() == 1 && selected_ &&
                 layer().places[*selected_].name == division && layer().places[*selected_].country == country,
                 "Division selection did not show its profile");
+            const auto& focus = layer().places[*selected_].focus;
+            expect(viewWidth_ >= focus.width() * 2.25f && viewHeight_ >= focus.height() * 2.25f,
+                "Selecting a division cropped out its surroundings");
             if (std::wstring_view(country) == L"Canada")
                 expect(learnText().find(L"Hudson Bay") != std::wstring::npos, "Division card did not load its blurb");
             if (std::wstring_view(country) == L"Kenya")
                 expect(layer().places[*selected_].contains({39.6682f, -4.0435f}),
                     "Mombasa's city centre is outside the county polygon");
+            if (std::wstring_view(country) == L"Japan") {
+                expect(layer().places[*selected_].capital == L"Shinjuku", "Tokyo's metropolitan seat is incorrect");
+                const auto nearby = toPixels({140.12f, 35.61f}); // Chiba.
+                expect(PtInRect(&map_, {std::lround(nearby.X), std::lround(nearby.Y)}),
+                    "Tokyo's map lost nearby prefecture context");
+            }
+            if (centres > 0) {
+                expect(shown(capitalLocation_), "Learn did not offer a way to zoom to the centre");
+                clicked(idCapitalLocation, BN_CLICKED);
+                expect(camera_ && layer().places[*selected_].contains(camera_->to),
+                    "Zoom to centre did not target the division's capital pin");
+                expect(camera_->toWidth >= focus.width() * 2.25f && camera_->toHeight >= focus.height() * 2.25f,
+                    "Zooming to the capital lost the division's surroundings");
+                setMode(Mode::capitals);
+                expect(round_.total() == 1 && round_.options().size() == 4 && !shown(capitalLocation_),
+                    "A verified division could not be used in the capital quiz");
+            }
             setMode(Mode::locate);
             expect(round_.total() == 1, "Individual division could not be used in the location quiz");
             setMode(Mode::learn);
@@ -473,6 +501,7 @@ private:
         controls_[1] = control(WC_BUTTONW, L"+", BS_OWNERDRAW | WS_VISIBLE, idZoomIn);
         controls_[2] = control(WC_BUTTONW, L"Fit map", BS_OWNERDRAW | WS_VISIBLE, idFit);
         controls_[3] = control(WC_BUTTONW, L"Zoom to place", BS_OWNERDRAW, idPlace);
+        capitalLocation_ = control(WC_BUTTONW, L"Zoom to capital", BS_OWNERDRAW, idCapitalLocation);
         creditsBox_ = control(WC_BUTTONW, L"Map credits", BS_OWNERDRAW | WS_VISIBLE, idCredits);
         chooseScope(ScopeKind::world);
         const auto japan = std::find_if(layer().places.begin(), layer().places.end(),
@@ -509,11 +538,28 @@ private:
         for (int i = 0; i < 2; ++i)
             MoveWindow(controls_[i], map_.right - 192 + i*44, map_.bottom - 47, 38, 33, TRUE);
         MoveWindow(controls_[2], map_.right - 104, map_.bottom - 47, 87, 33, TRUE);
-        MoveWindow(controls_[3], side, panel_.bottom - 53, contentWidth, 34, TRUE);
+        layoutProfileActions();
         MoveWindow(creditsBox_, width - 122, height - 34, 104, 25, TRUE);
         SetWindowPos(results_, HWND_TOP, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE);
         if (GetWindowLongPtrW(picker_, GWL_STYLE) & WS_VISIBLE) positionPicker();
         InvalidateRect(hwnd_, nullptr, FALSE);
+    }
+
+    void layoutProfileActions() {
+        const bool showPlace = mode_ == Mode::learn && selected_.has_value();
+        const bool showCapital = showPlace && layer().places[*selected_].hasPin()
+            && !layer().places[*selected_].capital.empty();
+        ShowWindow(controls_[3], showPlace ? SW_SHOW : SW_HIDE);
+        ShowWindow(capitalLocation_, showCapital ? SW_SHOW : SW_HIDE);
+        const int width = panel_.right - panel_.left - 40;
+        if (width <= 0) return;
+        const int left = panel_.left + 20, top = panel_.bottom - 53;
+        const int placeWidth = showCapital ? (width - 8) / 2 : width;
+        MoveWindow(controls_[3], left, top, placeWidth, 34, TRUE);
+        if (showCapital) {
+            SetWindowTextW(capitalLocation_, layer().regional ? L"Zoom to centre" : L"Zoom to capital");
+            MoveWindow(capitalLocation_, left + placeWidth + 8, top, width - placeWidth - 8, 34, TRUE);
+        }
     }
 
     void buildMapPaths() {
@@ -584,14 +630,14 @@ private:
                 break;
             }
         }
-        activateScope({country.name, country.focus, 0, index});
+        activateScope({country.name, placeFrame(country), 0, index});
     }
 
     void chooseDivision(std::optional<std::size_t> index) {
         const auto& divisions = atlas_.layers[*divisionsLayer_];
         if (index) {
             const auto& region = divisions.places[*index];
-            activateScope({region.name, region.focus, *divisionsLayer_, index});
+            activateScope({region.name, placeFrame(region), *divisionsLayer_, index});
         } else {
             Bounds bounds;
             const float center = atlas_.layers.front().places[*country_].focus.center().x;
@@ -734,7 +780,7 @@ private:
         } else {
             SetWindowTextW(search_, L"");
             select(country);
-            fit(countries[country].focus);
+            fit(placeFrame(countries[country]));
         }
     }
 
@@ -745,7 +791,7 @@ private:
         const std::wstring label = mode_ == Mode::capitals ? place.capital : place.name;
         feedback_ = (correct ? L"Correct. " : L"Correct answer: ") + label;
         selected_ = round_.target();
-        focusCamera(place.focus);
+        focusCamera(placeFrame(place));
         updatePanel();
         SetFocus(hwnd_);
     }
@@ -765,7 +811,7 @@ private:
 
     void frameQuestion() {
         if (round_.done()) return;
-        if (mode_ == Mode::capitals) focusCamera(layer().places[round_.target()].focus);
+        if (mode_ == Mode::capitals) focusCamera(placeFrame(layer().places[round_.target()]));
         else fit(scope_.extent);
     }
 
@@ -779,7 +825,7 @@ private:
         const bool learn = mode_ == Mode::learn;
         EnableWindow(randomBox_, !scope_.continent || scope_.label != L"Antarctica");
         ShowWindow(profile_, learn && selected_ ? SW_SHOW : SW_HIDE);
-        ShowWindow(controls_[3], learn && selected_ ? SW_SHOW : SW_HIDE);
+        layoutProfileActions();
         if (learn && selected_) {
             const auto& place = layer().places[*selected_];
             std::wstring body = place.summary;
@@ -850,8 +896,23 @@ private:
         const auto place = resultsIds_[index];
         SetWindowTextW(search_, L"");
         select(place);
-        fit(layer().places[place].focus);
+        fit(placeFrame(layer().places[place]));
         SetFocus(hwnd_);
+    }
+
+    Bounds placeFrame(const Place& place, std::optional<Point> centre = std::nullopt) const {
+        float minWidth = 10.f, minHeight = 6.f;
+        if (!place.country.empty() && country_) {
+            const auto& parent = atlas_.layers.front().places[*country_].focus;
+            // Keep a useful stretch of the parent country around small divisions.
+            minWidth = std::clamp(parent.width() * .36f, 2.8f, 14.f);
+            minHeight = std::clamp(parent.height() * .36f, 1.8f, 10.f);
+        }
+        const Point location = centre.value_or(place.focus.center());
+        const float halfWidth = std::max(place.focus.width() * 1.15f, minWidth / 2);
+        const float halfHeight = std::max(place.focus.height() * 1.15f, minHeight / 2);
+        return {location.x - halfWidth, location.y - halfHeight,
+                location.x + halfWidth, location.y + halfHeight};
     }
 
     float scale() const {
@@ -877,7 +938,7 @@ private:
         const auto target = bounds.center();
         const Point nearest{center_.x + std::remainder(target.x - center_.x, 360.f), target.y};
         camera_ = CameraMove{center_, nearest, viewWidth_, viewHeight_,
-            std::max(bounds.width() * 1.55f, 1.6f), std::max(bounds.height() * 1.55f, 1.0f), GetTickCount64()};
+            std::max(bounds.width(), 1.6f), std::max(bounds.height(), 1.0f), GetTickCount64()};
         if (!SetTimer(hwnd_, idCamera, 16, nullptr)) advanceCamera(camera_->started + 260);
     }
 
@@ -1041,7 +1102,9 @@ private:
             print(g, p.country.empty() ? p.continent : p.country, {x, y, textWidth, 24}, 15, accent, true);
             print(g, p.name, {x, y + 28, textWidth, 69}, 28, ink, true, true);
             drawFlag(g, p.flag, {r.GetRight() - 107, y + 24, 86, 59});
-            if (!p.capital.empty()) print(g, L"Capital  " + p.capital, {x, y + 104, width, 27}, 16, muted);
+            if (!p.capital.empty()) {
+                print(g, (layer().regional ? L"Seat  " : L"Capital  ") + p.capital, {x, y + 104, width, 27}, 16, muted);
+            }
             print(g, layer().regional ? L"Division profile" : (p.authored ? L"Factbook profile" : L"Map reference"),
                 {x, y + 132, width, 23}, 15, accent, true);
             return;
@@ -1062,8 +1125,9 @@ private:
         print(g, L"Question " + std::to_wstring(round_.question()) + L" / " + std::to_wstring(round_.total())
             + L"      Score " + std::to_wstring(round_.score()), {x, y + 42, width, 24}, 15, muted);
         const Place& target = layer().places[round_.target()];
+        const wchar_t* capitalPrompt = layer().regional ? L"What is the administrative centre of " : L"What is the capital of ";
         std::wstring prompt = mode_ == Mode::flags ? L"Which place uses this flag?"
-            : (mode_ == Mode::capitals ? L"What is the capital of " + target.name + L"?" : L"Find " + target.name);
+            : (mode_ == Mode::capitals ? capitalPrompt + target.name + L"?" : L"Find " + target.name);
         print(g, prompt, {x, y + 72, width, mode_ == Mode::flags ? 44.f : 95.f}, 21, ink, true, true);
         if (mode_ == Mode::flags) drawFlag(g, target.flag, {x + 6, y + 114, width - 12, 83});
         if (round_.answered()) print(g, feedback_, {x, r.GetBottom() - 114, width, 46},
@@ -1195,6 +1259,7 @@ private:
                 L"World and regional boundaries: Natural Earth · naturalearthdata.com\n\n"
                 L"Monaco boundary: © OpenStreetMap contributors, ODbL · openstreetmap.org/copyright\n\n"
                 L"Vatican City and Kenya county boundaries: geoBoundaries · geoboundaries.org\n\n"
+                L"Administrative centres: GeoNames, CC BY · geonames.org; Natural Earth; Wikidata\n\n"
                 L"Country flags: Flagpedia · flagpedia.net",
                 L"Geography Challenge Map Credits", MB_OK | MB_ICONINFORMATION);
         } else if (id == idSearch && notification == EN_CHANGE) {
@@ -1209,7 +1274,12 @@ private:
         } else if (id == idFit) {
             fit(scope_.extent);
         } else if (id == idPlace && selected_) {
-            focusCamera(layer().places[*selected_].focus);
+            focusCamera(placeFrame(layer().places[*selected_]));
+        } else if (id == idCapitalLocation && selected_) {
+            const auto& place = layer().places[*selected_];
+            if (place.hasPin()) {
+                focusCamera(placeFrame(place, place.capitalPosition));
+            }
         } else if (id == idZoomIn || id == idZoomOut) {
             zoom(id == idZoomIn ? 1.35f : 1.f / 1.35f,
                 POINT{(map_.left + map_.right) / 2, (map_.top + map_.bottom) / 2});
@@ -1332,7 +1402,7 @@ private:
     std::optional<CameraMove> camera_;
     RECT map_{0, 0, 800, 600}, panel_{};
     HWND hwnd_{}, modeBox_{}, scopeBox_{}, scopePlaceBox_{}, divisionBox_{}, picker_{};
-    HWND search_{}, results_{}, profile_{}, next_{}, randomBox_{}, creditsBox_{};
+    HWND search_{}, results_{}, profile_{}, next_{}, randomBox_{}, creditsBox_{}, capitalLocation_{};
     std::mt19937 random_{std::random_device{}()};
     std::array<HWND, 4> choices_{}, controls_{};
     HFONT font_{};

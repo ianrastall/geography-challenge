@@ -18,4 +18,4 @@ jobs:
       - name: Validate map data
         run: |
           python tools/map_topology.py --map map_data check
-          python tools/map_topology.py --map map_data/divisions check
+          python tools/map_topology.py --map map_data/divisions check --capitals map_data/division-capitals.json

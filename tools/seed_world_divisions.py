@@ -21,6 +21,8 @@ REPLACED_COUNTRIES = {"KEN"}  # Imported from geoBoundaries by seed_kenya_counti
 def division_name(row):
     if row["iso_3166_2"] == "US-DC":
         return "District of Columbia"
+    if row["adm1_code"] == "MEX-2727":
+        return "Ciudad de México"
     return row["name"].strip()
 
 
@@ -70,7 +72,7 @@ def build_layer(country, rows):
         props = {
             "name": label, "country": country["name"], "country_code": country["code"],
             "continent": country["continent"], "division_code": row["adm1_code"],
-            "division_type": row["type_en"],
+            "division_type": "Federal entity" if row["adm1_code"] == "MEX-2727" else row["type_en"],
         }
         entries.append((props, geometry))
     return sorted(entries, key=lambda item: item[0]["name"].casefold())

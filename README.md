@@ -17,6 +17,8 @@ Mode, Map scope, and the available place and division dropdowns share a row. Cho
 
 The quiz modes cover locating places, naming capitals, and identifying flags. Each round uses up to ten questions. Multiple-choice questions keep your answer pressed and mark the correct choice in green. The map focuses on the named place during capital questions and when an answer is revealed in the other modes.
 
+Choose a country and **All divisions** to practise its divisions in **Find on map** or **Capitals quiz**. Learn mode offers **Zoom to centre** for divisions with a verified pin. The [map data guide](map_data/README.md#division-capitals-and-administrative-centres) lists current capital and administrative centre coverage.
+
 ## Maps and study cards
 
 - `map_data/world.topo.json` is the starter world map. The [shared-topology guide](map_data/README.md) covers validation and replacement. The game draws each arc once and uses the associated polygons for hit testing.

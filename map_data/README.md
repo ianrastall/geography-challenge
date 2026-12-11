@@ -11,7 +11,7 @@ Run from the repository root with Python 3.12.
 ```sh
 python -m pip install -r tools/requirements-map.txt
 python tools/map_topology.py check
-python tools/map_topology.py --map map_data/divisions check
+python tools/map_topology.py --map map_data/divisions check --capitals map_data/division-capitals.json
 python tools/map_topology.py geojson countries > europe-fills.geojson
 python tools/map_topology.py borders countries > europe-borders.geojson
 ```
@@ -43,6 +43,20 @@ Regenerate Kenya separately from its source GeoJSON.
 python tools/seed_kenya_counties.py path/to/geoBoundaries-KEN-ADM1.geojson
 ```
 
+## Division capitals and administrative centres
+
+`division-capitals.json` stores the names and pins used in Learn and the capital quiz. Entries are keyed by the topology's `division_code`. Each entry has a `name`, WGS84 `coordinates` in longitude–latitude order, and a `source` for the point. The map check verifies each point against its division polygon. The file supplies 259 centres for the following divisions.
+
+- **United States, 51.** The 50 state capitals and Washington, D.C. [U.S. Citizenship and Immigration Services map](https://www.uscis.gov/sites/default/files/document/lesson-plans/US_geography_answer_key.pdf#page=3)
+- **Japan, 47.** The centres of all prefectures. Tokyo's pin marks the metropolitan government offices in Shinjuku. [National Diet Library](https://ndlsearch.ndl.go.jp/en/rnavi/politics/440739) · [Tokyo Metropolitan Government](https://www.english.metro.tokyo.lg.jp/w/000-101-000543)
+- **Mexico, 32.** The capitals of all federal entities. The map uses Ciudad de México for the former Distrito Federal. [INEGI division map](https://beta.cuentame.inegi.org.mx/imprime_tu_mapa/doc/nal-division_estatal_con_capitales-color.pdf) · [2016 naming reform](https://sidof.segob.gob.mx/notas/docFuente/5424565)
+- **Brazil, 27.** The state capitals and Brasília in the Federal District. [IBGE political map](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_do_brasil/politico/brasil_politico5000k_2023.pdf)
+- **Argentina, 24.** The 23 province capitals and the Autonomous City of Buenos Aires. Viedma's pin uses a Georef location in its General Lavalle neighbourhood because the atlas simplifies the river beside the city centre. [Instituto Geográfico Nacional](https://www.ign.gob.ar/nuestrasactividades/geografia/datosargentina/divisionpolitica) · [Georef](https://www.argentina.gob.ar/georef/georef-servicio-de-normalizacion-de-direcciones-y-unidades-territoriales-de-argentina)
+- **Canada, 13.** The capitals of all provinces and territories. [Discover Canada](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-regions.html)
+- **South Africa, nine.** The capitals of all provinces. [South African Government](https://www.gov.za/about-sa/south-africas-provinces)
+- **Australia, nine.** The six state capitals, Canberra, Darwin, and the administration office's locality of Jervis Bay Village. [Department of Home Affairs](https://immi.homeaffairs.gov.au/citizenship/test-and-interview/listen-to-podcast/transcript-episode-2) · [Jervis Bay Territory administration](https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis-bay-territory/governance-administration)
+- **Kenya, 47.** The county government headquarters, including Mokowe in Lamu, Mbale in Vihiga, and Rumuruti in Laikipia. [County Governments Act](https://kenyalaw.org/akn/ke/act/2012/17) · [State Department for Devolution](https://devolution.go.ke/county-information) · [Lamu County](https://lamu.go.ke/county-leadership/) · [Vihiga County](https://vihiga.go.ke/explore/towns/mbale-town) · [Rumuruti Municipality](https://rumuruti.laikipia.go.ke/about/)
+
 ## Add or edit a map
 
 Edit a shared arc once so both territories receive the same change. Validation rejects invalid rings, overlapping polygons, mismatched boundary segments, gaps or additions relative to the approved footprint, and country capital pins outside their polygons. The guarantee applies to the geometry within each layer and its approved footprint. Geographic choices such as coastline accuracy, omitted islands, and disputed boundaries still depend on the source data.
@@ -66,6 +80,7 @@ Bajo Nuevo Bank, Bir Tawil, Brazilian Island, Scarborough Reef, Serranilla Bank,
 ## Data credits
 
 - Worldwide division boundaries and names come from [Natural Earth Admin 1](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/), released into the [public domain](https://www.naturalearthdata.com/about/terms-of-use/).
+- Administrative centre pins come primarily from [GeoNames](https://download.geonames.org/export/dump/) and [Natural Earth Populated Places](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/), with a few points from the individual sources above. Point-level links are in `division-capitals.json`.
 - Monaco land border and coastline adapted from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [relation 2220322](https://www.openstreetmap.org/relation/2220322), under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). Monaco's capital point comes from [GeoNames](https://www.geonames.org/2993458/monaco.html).
 - Vatican City outline adapted from [geoBoundaries](https://www.geoboundaries.org/api/current/gbOpen/VAT/ADM0/). Tagus coastline adapted from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/).
 - Schelten's assignment was checked against the [Canton of Bern](https://www.beinfo.sites.be.ch/de/start/rubriken/zubesuch/zubesuch-202407-Schelten.html).

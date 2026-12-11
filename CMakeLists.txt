@@ -21,6 +21,7 @@ add_custom_command(
         "${CMAKE_CURRENT_SOURCE_DIR}/map_data/world.topo.json"
         "${CMAKE_CURRENT_SOURCE_DIR}/map_data/europe.topo.json"
         "${CMAKE_CURRENT_SOURCE_DIR}/map_data/factbook-cards.json"
+        "${CMAKE_CURRENT_SOURCE_DIR}/map_data/division-capitals.json"
         "${DIVISION_INPUTS}" ${DIVISION_MAPS} ${DIVISION_BLURBS} ${FACTBOOKS}
     VERBATIM
 )

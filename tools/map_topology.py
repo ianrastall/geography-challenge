@@ -303,30 +303,44 @@ def geojson_borders(arcs, owners):
     }
 
 
-def check_maps(path):
+def check_maps(path, capital_file=None):
     paths = sorted(path.glob("*.topo.json")) if path.is_dir() else [path]
     require(paths, f"{path}: no TopoJSON files")
+    remaining = read_json(capital_file) if capital_file else {}
     totals = Counter()
     for file in paths:
         try:
             layers = validate(read_json(file))
             for name, (entries, owners) in layers.items():
+                for props, geometry in entries:
+                    code = props.get("division_code")
+                    if code in remaining:
+                        record = remaining.pop(code)
+                        point = record["coordinates"]
+                        require(record["name"].strip() and record["source"].strip() and
+                                len(point) == 2 and geometry.covers(Point(point)),
+                                f"{name}/{props['name']}: invalid or misplaced administrative centre")
+                        totals["capitals"] += 1
                 segments = sum(len(territories) == 2 for territories in owners.values())
                 totals.update(layers=1, features=len(entries), segments=segments)
                 if len(paths) == 1:
                     print(f"{name}: {len(entries)} features, {segments} shared border segments")
         except (ValueError, OSError, KeyError, TypeError, ShapelyError) as error:
             raise ValueError(f"{file}: {error}") from error
+    require(not remaining, f"Unknown division capital codes: {', '.join(sorted(remaining))}")
     if len(paths) > 1:
         print(f"{path}: {totals['layers']} layers, {totals['features']} features, "
               f"{totals['segments']} shared border segments")
+    if capital_file:
+        print(f"{totals['capitals']} administrative centres verified against their division polygons")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--map", type=Path, default=DEFAULT_MAP, help="TopoJSON file or directory to check")
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("check", help="Validate all map layers against their coverage masks")
+    check = commands.add_parser("check", help="Validate all map layers against their coverage masks")
+    check.add_argument("--capitals", type=Path, help="Also validate division capital names, sources, and pins")
     legacy = commands.add_parser("import-lua", help="Convert the original Europe Lua data")
     legacy.add_argument("--source", type=Path, default=ROOT)
     pack = commands.add_parser("pack", help="Encode an already aligned GeoJSON layer with an approved coverage mask")
@@ -349,7 +363,7 @@ def main():
             coverage = shape(read_json(args.coverage))
             write_topology(args.map, pack_layers({args.layer: entries}, {args.layer: coverage}))
         elif args.command == "check":
-            check_maps(args.map)
+            check_maps(args.map, args.capitals)
         else:
             topology = read_json(args.map)
             layers = validate(topology)

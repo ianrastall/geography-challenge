@@ -131,7 +131,7 @@ def region_card(props, profiles, blurbs):
     if props.get("division_type"):
         info.append(("Division type", props["division_type"]))
     if props.get("capital"):
-        info.append(("Regional capital", props["capital"]))
+        info.append(("Administrative centre", props["capital"]))
     local_blurb = blurbs.get(props.get("division_code", "")) or blurbs.get(f"{country} / {name}")
     local_blurb = local_blurb or props.get("description", "")
     if not props.get("division_code"):
@@ -215,12 +215,21 @@ def main():
         layer = "regions-" + path.name.removesuffix(".topo.json")
         layers.append((layer, read_map_json(path)))
     countries = {item["properties"]["name"] for item in world["objects"]["countries"]["geometries"]}
+    capitals = read_map_json("division-capitals.json")
     parents = set()
     for name, topology in layers[1:]:
-        group = {item["properties"]["country"] for item in topology["objects"][name]["geometries"]}
+        divisions = topology["objects"][name]["geometries"]
+        group = {item["properties"]["country"] for item in divisions}
         if len(group) != 1 or not group <= countries or group & parents:
             raise ValueError(f"{name}: expected a unique division layer for one world-map country, got {group}")
         parents.update(group)
+        for division in divisions:
+            props = division["properties"]
+            centre = capitals.pop(props.get("division_code"), None)
+            if centre is not None:
+                props.update(capital=centre["name"], capital_coordinates=centre["coordinates"])
+    if capitals:
+        raise ValueError(f"Unknown division capital codes: {', '.join(sorted(capitals))}")
     blurb_path = MAP_DATA / "division-blurbs.json"
     blurbs = json.loads(blurb_path.read_text(encoding="utf-8-sig")) if blurb_path.is_file() else {}
     if not isinstance(blurbs, dict) or not all(isinstance(blurb, str) for blurb in blurbs.values()):
