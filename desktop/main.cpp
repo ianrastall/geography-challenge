@@ -278,7 +278,9 @@ public:
                 std::tuple{L"Brazil", L"São Paulo", 27, 27}, std::tuple{L"South Africa", L"Gauteng", 9, 9},
                 std::tuple{L"Canada", L"Ontario", 13, 13}, std::tuple{L"Fiji", L"Rotuma", 5, 0},
                 std::tuple{L"Kenya", L"Mombasa", 47, 47}, std::tuple{L"Mexico", L"Ciudad de México", 32, 32},
-                std::tuple{L"Argentina", L"Río Negro", 24, 24}, std::tuple{L"Australia", L"Jervis Bay Territory", 10, 9}}) {
+                std::tuple{L"Argentina", L"Río Negro", 24, 24}, std::tuple{L"Australia", L"Jervis Bay Territory", 10, 9},
+                std::tuple{L"Colombia", L"Cundinamarca", 33, 33}, std::tuple{L"Nigeria", L"Lagos", 37, 37},
+                std::tuple{L"Sweden", L"Blekinge", 21, 21}, std::tuple{L"Türkiye", L"Hatay", 81, 81}}) {
             pickCountry(country);
             expect(IsWindowEnabled(divisionBox_), "Country division picker was disabled");
             openPicker(Picker::division);
@@ -290,8 +292,17 @@ public:
                 expect(scope_.extent.width() < 20 && std::abs(center_.x) > 170,
                     "Fiji's divisions were split by the antimeridian");
             }
-            const auto mappedCentres = std::count_if(layer().places.begin(), layer().places.end(), [](const Place& place) {
-                return !place.capital.empty() && place.hasPin() && place.contains(place.capitalPosition);
+            const auto& places = layer().places;
+            const auto pinInExpectedPlace = [&](const Place& place, Point point) {
+                if (place.country == L"Colombia" && place.name == L"Cundinamarca") {
+                    return !place.contains(point) && std::any_of(places.begin(), places.end(), [&](const Place& host) {
+                        return host.name == L"Bogota" && host.contains(point);
+                    });
+                }
+                return place.contains(point);
+            };
+            const auto mappedCentres = std::count_if(places.begin(), places.end(), [&](const Place& place) {
+                return !place.capital.empty() && place.hasPin() && pinInExpectedPlace(place, place.capitalPosition);
             });
             expect(mappedCentres == centres, "A verified administrative centre is missing or outside its division");
             openPicker(Picker::division);
@@ -306,6 +317,9 @@ public:
                 "Selecting a division cropped out its surroundings");
             if (std::wstring_view(country) == L"Canada")
                 expect(learnText().find(L"Hudson Bay") != std::wstring::npos, "Division card did not load its blurb");
+            if (std::wstring_view(country) == L"Colombia")
+                expect(learnText().find(L"Bogota (separate division)") != std::wstring::npos,
+                    "Cundinamarca's card does not explain its external centre");
             if (std::wstring_view(country) == L"Kenya")
                 expect(layer().places[*selected_].contains({39.6682f, -4.0435f}),
                     "Mombasa's city centre is outside the county polygon");
@@ -318,8 +332,8 @@ public:
             if (centres > 0) {
                 expect(shown(capitalLocation_), "Learn did not offer a way to zoom to the centre");
                 clicked(idCapitalLocation, BN_CLICKED);
-                expect(camera_ && layer().places[*selected_].contains(camera_->to),
-                    "Zoom to centre did not target the division's capital pin");
+                expect(camera_ && pinInExpectedPlace(layer().places[*selected_], camera_->to),
+                    "Zoom to centre did not target the administrative centre pin");
                 expect(camera_->toWidth >= focus.width() * 2.25f && camera_->toHeight >= focus.height() * 2.25f,
                     "Zooming to the capital lost the division's surroundings");
                 setMode(Mode::capitals);
@@ -1257,7 +1271,7 @@ private:
         } else if (id == idCredits && notification == BN_CLICKED) {
             MessageBoxW(hwnd_,
                 L"World and regional boundaries: Natural Earth · naturalearthdata.com\n\n"
-                L"Monaco boundary: © OpenStreetMap contributors, ODbL · openstreetmap.org/copyright\n\n"
+                L"Monaco boundary and Karlskrona pin: © OpenStreetMap contributors, ODbL · openstreetmap.org/copyright\n\n"
                 L"Vatican City and Kenya county boundaries: geoBoundaries · geoboundaries.org\n\n"
                 L"Administrative centres: GeoNames, CC BY · geonames.org; Natural Earth; Wikidata\n\n"
                 L"Country flags: Flagpedia · flagpedia.net",

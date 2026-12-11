@@ -312,14 +312,22 @@ def check_maps(path, capital_file=None):
         try:
             layers = validate(read_json(file))
             for name, (entries, owners) in layers.items():
+                division_shapes = {props["division_code"]: geometry for props, geometry in entries if "division_code" in props}
                 for props, geometry in entries:
                     code = props.get("division_code")
                     if code in remaining:
                         record = remaining.pop(code)
-                        point = record["coordinates"]
-                        require(record["name"].strip() and record["source"].strip() and
-                                len(point) == 2 and geometry.covers(Point(point)),
-                                f"{name}/{props['name']}: invalid or misplaced administrative centre")
+                        coords = record["coordinates"]
+                        label = f"{name}/{props['name']}"
+                        require(record["name"].strip() and record["source"].strip() and len(coords) == 2,
+                                f"{label}: invalid administrative centre")
+                        point = Point(coords)
+                        if "seat_division" in record:
+                            host = division_shapes.get(record["seat_division"])
+                            require(host is not None and host.covers(point) and not geometry.covers(point),
+                                    f"{label}: administrative centre must be in its declared host division")
+                        else:
+                            require(geometry.covers(point), f"{label}: misplaced administrative centre")
                         totals["capitals"] += 1
                 segments = sum(len(territories) == 2 for territories in owners.values())
                 totals.update(layers=1, features=len(entries), segments=segments)
@@ -332,7 +340,7 @@ def check_maps(path, capital_file=None):
         print(f"{path}: {totals['layers']} layers, {totals['features']} features, "
               f"{totals['segments']} shared border segments")
     if capital_file:
-        print(f"{totals['capitals']} administrative centres verified against their division polygons")
+        print(f"{totals['capitals']} administrative centres verified against the division polygons")
 
 
 def main():

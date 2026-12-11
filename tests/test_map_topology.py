@@ -1,8 +1,10 @@
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
 from shapely.geometry import Point, Polygon, box
 
-from tools.map_topology import geojson_borders, pack_layers, validate
+from tools.map_topology import check_maps, geojson_borders, pack_layers, validate, write_topology
 
 
 class MapTopologyTests(unittest.TestCase):
@@ -67,6 +69,25 @@ class MapTopologyTests(unittest.TestCase):
         features = [({"name": "West"}, box(0, 0, 1, 1)), ({"name": "East"}, box(1, 0, 2, 1))]
         topology = pack_layers({"test": features}, {"test": box(0, 0, 2, 1)})
         self.assertEqual(len(validate(topology)["test"][0]), 2)
+
+    def test_seat_in_other_division_requires_declared_host(self):
+        topology = pack_layers({"regions-test": [
+            ({"name": "West", "division_code": "WEST"}, box(0, 0, 1, 1)),
+            ({"name": "East", "division_code": "EAST"}, box(1, 0, 2, 1)),
+        ]})
+        with TemporaryDirectory() as directory:
+            map_path = Path(directory) / "test.topo.json"
+            capital_path = Path(directory) / "capitals.json"
+            write_topology(map_path, topology)
+            capital_path.write_text(
+                '{"WEST":{"name":"Seat","coordinates":[1.5,0.5],"source":"Gazetteer","seat_division":"EAST"}}',
+                encoding="utf-8",
+            )
+            check_maps(map_path, capital_path)
+            capital_path.write_text('{"WEST":{"name":"Seat","coordinates":[1.5,0.5],"source":"Gazetteer"}}',
+                                    encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "misplaced administrative centre"):
+                check_maps(map_path, capital_path)
 
 
 if __name__ == "__main__":

@@ -132,6 +132,8 @@ def region_card(props, profiles, blurbs):
         info.append(("Division type", props["division_type"]))
     if props.get("capital"):
         info.append(("Administrative centre", props["capital"]))
+    if props.get("capital_host"):
+        info.append(("Centre location", props["capital_host"] + " (separate division)"))
     local_blurb = blurbs.get(props.get("division_code", "")) or blurbs.get(f"{country} / {name}")
     local_blurb = local_blurb or props.get("description", "")
     if not props.get("division_code"):
@@ -223,11 +225,15 @@ def main():
         if len(group) != 1 or not group <= countries or group & parents:
             raise ValueError(f"{name}: expected a unique division layer for one world-map country, got {group}")
         parents.update(group)
+        division_names = {item["properties"]["division_code"]: item["properties"]["name"]
+                          for item in divisions if "division_code" in item["properties"]}
         for division in divisions:
             props = division["properties"]
             centre = capitals.pop(props.get("division_code"), None)
             if centre is not None:
                 props.update(capital=centre["name"], capital_coordinates=centre["coordinates"])
+                if "seat_division" in centre:
+                    props["capital_host"] = division_names[centre["seat_division"]]
     if capitals:
         raise ValueError(f"Unknown division capital codes: {', '.join(sorted(capitals))}")
     blurb_path = MAP_DATA / "division-blurbs.json"
