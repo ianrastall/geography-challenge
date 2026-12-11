@@ -1,0 +1,912 @@
+{
+ "FRA": [
+  "Brittany"
+ ],
+ "DEU": [
+  "Mecklenburg-Western Pomerania"
+ ],
+ "CHE": [
+  "Basel-Landschaft"
+ ],
+ "POL": [
+  "Świętokrzyskie",
+  "Opole"
+ ],
+ "AFG": [
+  "Hilmand",
+  "Hirat",
+  "Jawzjan",
+  "Parwan (Province) [AFG-1769]",
+  "Parwan (Province) [AFG-1772]",
+  "Sari Pul",
+  "Uruzgan (Province) [AFG-1752]",
+  "Uruzgan (Province) [AFG-1753]"
+ ],
+ "AGO": [
+  "Cuando Cubango"
+ ],
+ "ARE": [
+  "Neutral Zone (Emirate) [ARE-344]",
+  "Neutral Zone (Emirate) [ARE-347]",
+  "Umm Al Qaywayn"
+ ],
+ "ARG": [
+  "Ciudad de Buenos Aires"
+ ],
+ "ASM": [
+  "Swain's Island"
+ ],
+ "ATF": [
+  "Archipel des Crozet",
+  "Iles Eparses de l'ocean Indien"
+ ],
+ "AUS": [
+  "Jervis Bay Territory",
+  "Lord Howe Island"
+ ],
+ "AZE": [
+  "Dəvəçi",
+  "Gəncə",
+  "Lankaran (District) [AZE-1707]",
+  "Lankaran (District) [AZE-1735]",
+  "Xanlar",
+  "Xizı",
+  "Xocavənd",
+  "Şəki (District)",
+  "Şəki (Municipality)"
+ ],
+ "BFA": [
+  "Komoé"
+ ],
+ "BHR": [
+  "Al Janūbīyah",
+  "Al Manāmah",
+  "Al Muḩarraq",
+  "Al Wusţá",
+  "Ash Shamālīyah"
+ ],
+ "BHS": [
+  "Crooked Island and Long Cay"
+ ],
+ "BIH": [
+  "Banja Luka",
+  "Bijeljina",
+  "Bosnian Podrinje",
+  "Brčko Distrikt",
+  "Central Bosnia",
+  "Doboj",
+  "Foča",
+  "Herzegovina-Neretva",
+  "Posavina",
+  "Sarajevo",
+  "Sarajevo-romanija",
+  "Trebinje",
+  "Tuzla",
+  "Una-Sana",
+  "Vlasenica",
+  "West Bosnia",
+  "West Herzegovina",
+  "Zenica-Doboj"
+ ],
+ "BMU": [
+  "City of Saint George"
+ ],
+ "BOL": [
+  "El Beni"
+ ],
+ "BTN": [
+  "Chhukha",
+  "Chirang",
+  "Geylegphug",
+  "Samchi",
+  "Shemgang",
+  "Tashi Yangtse",
+  "Tashigang",
+  "Tongsa"
+ ],
+ "CIV": [
+  "Agnéby",
+  "Bafing",
+  "Cavally",
+  "Dix-Huit Montagnes",
+  "Fromager",
+  "Haut-Sassandra",
+  "Marahoué",
+  "N'zi-Comoé",
+  "Sud-Bandama",
+  "Sud-Comoé",
+  "Worodougou"
+ ],
+ "CMR": [
+  "Extrême-Nord"
+ ],
+ "COD": [
+  "Bandundu",
+  "Bas-Congo",
+  "Katanga",
+  "Orientale"
+ ],
+ "COK": [
+  "Aitutaki",
+  "Atiu",
+  "Mangaia",
+  "Manihiki",
+  "Mauke",
+  "Mitiaro",
+  "Palmerston",
+  "Penrhyn",
+  "Pukapuka",
+  "Rakahanga",
+  "Rarotonga"
+ ],
+ "COL": [
+  "San Andrés y Providencia"
+ ],
+ "COM": [
+  "Andjazîdja",
+  "Andjouân",
+  "Moûhîlî"
+ ],
+ "CUB": [
+  "Ciudad de la Habana"
+ ],
+ "CYP": [
+  "Famagusta",
+  "Limassol",
+  "Nicosia",
+  "Paphos"
+ ],
+ "CZE": [
+  "Prague",
+  "Vysočina",
+  "Zlínský",
+  "Ústecký"
+ ],
+ "DNK": [
+  "Midtjylland",
+  "Nordjylland",
+  "Sjaælland"
+ ],
+ "DOM": [
+  "Bahoruco",
+  "Hermanas",
+  "La Estrelleta"
+ ],
+ "EGY": [
+  "Ad Daqahliyah",
+  "Al Bahr al Ahmar",
+  "Al Buhayrah",
+  "Al Fayyum",
+  "Al Gharbiyah",
+  "Al Iskandariyah",
+  "Al Isma`iliyah",
+  "Al Jizah",
+  "Al Minufiyah",
+  "Al Minya",
+  "Al Qahirah",
+  "Al Qalyubiyah",
+  "Al Wadi at Jadid",
+  "As Suways",
+  "Ash Sharqiyah",
+  "Bur Sa`id",
+  "Dumyat",
+  "Janub Sina'",
+  "Kafr ash Shaykh",
+  "Shamal Sina'"
+ ],
+ "ERI": [
+  "Debubawi Keyih Bahri",
+  "Semenawi Keyih Bahri"
+ ],
+ "ETH": [
+  "Gambela Peoples",
+  "Harari People",
+  "Southern Nations, Nationalities and Peoples"
+ ],
+ "FIN": [
+  "Päijät-Häme"
+ ],
+ "GAB": [
+  "Wouleu-Ntem"
+ ],
+ "GBR": [
+  "Antrim",
+  "Ards",
+  "Armagh",
+  "Ballymena",
+  "Ballymoney",
+  "Banbridge",
+  "Bournemouth",
+  "Carrickfergus",
+  "Castlereagh",
+  "City",
+  "Coleraine",
+  "Craigavon",
+  "Derry",
+  "Down",
+  "Dungannon",
+  "Eilean Siar",
+  "Fermanagh",
+  "Halton (Metropolitan Borough)",
+  "Halton (Unitary Authority)",
+  "Larne",
+  "Limavady",
+  "Lisburn",
+  "Magherafelt",
+  "Merseyside",
+  "Moyle",
+  "Newtownabbey",
+  "North Down",
+  "Omagh",
+  "Orkney",
+  "Poole",
+  "Royal Borough of Windsor and Maidenhead",
+  "Strabane"
+ ],
+ "GEO": [
+  "Ajaria"
+ ],
+ "GHA": [
+  "Brong Ahafo"
+ ],
+ "GRC": [
+  "Anatoliki Makedonia kai Thraki",
+  "Ayion Oros",
+  "Dytiki Ellada",
+  "Dytiki Makedonia",
+  "Ionioi Nisoi",
+  "Ipeiros",
+  "Kentriki Makedonia",
+  "Kriti",
+  "Notio Aigaio",
+  "Stereá Elláda",
+  "Voreio Aigaio"
+ ],
+ "GRD": [
+  "Carriacou and Petite Martinique"
+ ],
+ "GRL": [
+  "Kommune Kujalleq",
+  "Kommuneqarfik Sermersooq",
+  "Nationalparken",
+  "Pituffik",
+  "Qaasuitsup Kommunia",
+  "Qeqqata Kommunia"
+ ],
+ "HRV": [
+  "Brodsko-Posavska (County) [HRV-1604]",
+  "Istarska",
+  "Medimurska",
+  "Zadarska",
+  "Zagrebacka"
+ ],
+ "HTI": [
+  "L'Artibonite"
+ ],
+ "HUN": [
+  "Veszprém (Urban county)"
+ ],
+ "IDN": [
+  "Bangka-Belitung",
+  "Jakarta Raya",
+  "Yogyakarta"
+ ],
+ "IOA": [
+  "Christmas Island",
+  "Cocos (Keeling) Islands"
+ ],
+ "IRL": [
+  "Dún Laoghaire–Rathdown",
+  "Fingal",
+  "Laoighis",
+  "North Tipperary",
+  "South Dublin",
+  "South Tipperary"
+ ],
+ "IRN": [
+  "Esfahan",
+  "Kordestan"
+ ],
+ "IRQ": [
+  "Al-Basrah",
+  "An-Najaf",
+  "Arbil",
+  "As-Sulaymaniyah",
+  "At-Ta'mim",
+  "Dihok"
+ ],
+ "ISL": [
+  "Austurland",
+  "Höfuðborgarsvæði",
+  "Norðurland eystra",
+  "Norðurland vestra",
+  "Suðurland",
+  "Suðurnes",
+  "Vestfirðir",
+  "Vesturland"
+ ],
+ "ISR": [
+  "HaDarom",
+  "HaMerkaz",
+  "HaZafon"
+ ],
+ "JOR": [
+  "Jarash"
+ ],
+ "KAZ": [
+  "Aqmola",
+  "Qaraghandy",
+  "Qostanay",
+  "Qyzylorda",
+  "South Kazakhstan",
+  "Zhambyl"
+ ],
+ "KGZ": [
+  "Ysyk-Köl"
+ ],
+ "KHM": [
+  "Kaôh Kong",
+  "Krong Pailin",
+  "Krong Preah Sihanouk",
+  "Krâchéh",
+  "Otdar Mean Chey",
+  "Pouthisat",
+  "Rôtânôkiri",
+  "Stœng Trêng"
+ ],
+ "KOR": [
+  "Gwangju",
+  "South Jeolla"
+ ],
+ "KOS": [
+  "Dečani",
+  "Dragaš",
+  "Glogovac",
+  "Istok",
+  "Kačanik",
+  "Klina",
+  "Kosovo Polje",
+  "Kosovska Kamenica",
+  "Kosovska Mitrovica",
+  "Leposavić",
+  "Lipljan",
+  "Mališevo",
+  "Novo Brdo",
+  "Obilić",
+  "Orahovac",
+  "Podujevo",
+  "Srbica",
+  "Suva Reka",
+  "Vitina",
+  "Vučitrn",
+  "Zubin Potok",
+  "Zvečan",
+  "Štimlje",
+  "Štrpce"
+ ],
+ "LAO": [
+  "Louangphrabang",
+  "Saravan",
+  "Xaignabouri",
+  "Xékong"
+ ],
+ "LBN": [
+  "An Nabatiyah",
+  "North Lebanon",
+  "South Lebanon"
+ ],
+ "LBY": [
+  "Ajdabiya",
+  "Al Jabal al Akhdar",
+  "Al Jifarah",
+  "Al Jufrah",
+  "Al Kufrah",
+  "Al Marj",
+  "Al Marqab",
+  "Al Qubbah",
+  "An Nuqat al Khams",
+  "Ash Shati'",
+  "Az Zawiyah",
+  "Ghadamis",
+  "Mizdah",
+  "Surt",
+  "Tajura' wa an Nawahi al Arba"
+ ],
+ "LCA": [
+  "Dauphin",
+  "Praslin"
+ ],
+ "LKA": [
+  "Kægalla",
+  "Kŏḷamba",
+  "Mahanuvara",
+  "Maḍakalapuva",
+  "Nuvara Ĕliya",
+  "Yāpanaya"
+ ],
+ "LTU": [
+  "Kauno",
+  "Panevezio",
+  "Utenos"
+ ],
+ "LVA": [
+  "Aglonas",
+  "Aizputes",
+  "Aknistes",
+  "Alojas",
+  "Alsungas",
+  "Amatas",
+  "Apes",
+  "Auces",
+  "Babites",
+  "Baldones",
+  "Baltinavas",
+  "Beverinas",
+  "Brocenu",
+  "Burtnieku",
+  "Carnikavas",
+  "Cesu",
+  "Cesvaines",
+  "Ciblas",
+  "Dagdas",
+  "Daugavpils (Republican City)",
+  "Dundagas",
+  "Durbes",
+  "Engures",
+  "Erglu",
+  "Garkalnes",
+  "Grobinas",
+  "Iecavas",
+  "Ikskiles",
+  "Ilukstes",
+  "Incukalna",
+  "Jaunjelgavas",
+  "Jaunpiebalgas",
+  "Jaunpils",
+  "Jekabpils (Republican City)",
+  "Jelgava (Republican City)",
+  "Kandavas",
+  "Karsavas",
+  "Keguma",
+  "Kocenu",
+  "Kokneses",
+  "Krimuldas",
+  "Krustpils",
+  "Lielvardes",
+  "Ligatnes",
+  "Lubanas",
+  "Malpils",
+  "Mazsalacas",
+  "Mersraga",
+  "Nauksenu",
+  "Neretas",
+  "Nicas",
+  "Ozolnieku",
+  "Pargaujas",
+  "Pavilostas",
+  "Plavinu",
+  "Priekules",
+  "Priekulu",
+  "Raunas",
+  "Rezeknes",
+  "Riebinu",
+  "Rojas",
+  "Rucavas",
+  "Rugaju",
+  "Rujienas",
+  "Rundales",
+  "Salacgrivas",
+  "Salas",
+  "Sejas",
+  "Skriveru",
+  "Skrundas",
+  "Stopinu",
+  "Strencu",
+  "Tervetes",
+  "Vainodes",
+  "Varaklanu",
+  "Varkavas",
+  "Vecpiebalgas",
+  "Vecumnieku",
+  "Ventspils (Republican City)",
+  "Viesites",
+  "Vilakas",
+  "Vilanu",
+  "Zilupes"
+ ],
+ "MAR": [
+  "Chaouia - Ouardigha",
+  "Doukkala - Abda",
+  "Fès - Boulemane",
+  "Gharb - Chrarda - Béni Hssen",
+  "Grand Casablanca",
+  "Guelmim - Es-Semara",
+  "Marrakech - Tensift - Al Haouz",
+  "Meknès - Tafilalet",
+  "Rabat - Salé - Zemmour - Zaer",
+  "Tadla - Azilal",
+  "Tanger - Tétouan",
+  "Taza - Al Hoceima - Taounate"
+ ],
+ "MDA": [
+  "Camenca",
+  "Comrat",
+  "Grigoriopol",
+  "Rezina (District) [MDA-1644]",
+  "Rezina (District) [MDA-1645]",
+  "Stîngă Nistrului"
+ ],
+ "MDG": [
+  "Alaotra-Mangoro",
+  "Amoron'i Mania",
+  "Analamanga",
+  "Analanjirofo",
+  "Androy",
+  "Anosy",
+  "Atsimo-Andrefana",
+  "Atsimo-Atsinanana",
+  "Atsinanana",
+  "Betsiboka",
+  "Boeny",
+  "Bongolava",
+  "Diana",
+  "Haute Matsiatra",
+  "Ihorombe",
+  "Itasy",
+  "Melaky",
+  "Menabe",
+  "Sava",
+  "Sofia",
+  "Vakinankaratra",
+  "Vatovavy-Fitovinany"
+ ],
+ "MEX": [
+  "Coahuila",
+  "Michoacán",
+  "Veracruz"
+ ],
+ "MHL": [
+  "Railik Chain",
+  "Ratak Chain"
+ ],
+ "MKD": [
+  "Brod",
+  "Drugovo",
+  "Oslomej",
+  "Skopje",
+  "Vraneštica",
+  "Zajas"
+ ],
+ "MLT": [
+  "Fontana, Gozo",
+  "Isla",
+  "San Pawl il-Bahar",
+  "Żebbuġ (MLT-5946)",
+  "Żebbuġ (MLT-5977)"
+ ],
+ "MNE": [
+  "Cetinje"
+ ],
+ "MNG": [
+  "Arhangay",
+  "Dzavhan",
+  "Hentiy",
+  "Hovd",
+  "Sühbaatar"
+ ],
+ "MNP": [
+  "Northern Islands",
+  "Rota",
+  "Saipan",
+  "Tinian"
+ ],
+ "MOZ": [
+  "Maputo (Province) [MOZ-1927]",
+  "Maputo (Province) [MOZ-5854]"
+ ],
+ "MUS": [
+  "Agaléga",
+  "Beau Bassin-Rose Hill",
+  "Curepipe",
+  "Quatre Bornes",
+  "Vacoas-Phoenix"
+ ],
+ "MWI": [
+  "Chitipa (District) [MWI-1194]",
+  "Chitipa (District) [MWI-1873]"
+ ],
+ "NAM": [
+  "Caprivi"
+ ],
+ "NCL": [
+  "Îles Loyauté"
+ ],
+ "NGA": [
+  "Federal Capital Territory"
+ ],
+ "NIC": [
+  "Atlántico Norte",
+  "Atlántico Sur"
+ ],
+ "NOR": [
+  "Aust-Agder",
+  "Hedmark",
+  "Hordaland",
+  "Nord-Trøndelag",
+  "Oppland",
+  "Sogn og Fjordane",
+  "Sør-Trøndelag",
+  "Vest-Agder"
+ ],
+ "NPL": [
+  "Bheri",
+  "Bhojpur",
+  "Dhawalagiri",
+  "Janakpur",
+  "Mahakali",
+  "Mechi",
+  "Narayani",
+  "Rapti",
+  "Sagarmatha",
+  "Seti"
+ ],
+ "NZL": [
+  "Antipodes Islands",
+  "Auckland Islands",
+  "Campbell Islands",
+  "Kermadec Islands",
+  "The Snares",
+  "Three Kings Islands",
+  "Tokelau"
+ ],
+ "OMN": [
+  "Al Dhahira"
+ ],
+ "PAK": [
+  "F.A.T.A.",
+  "F.C.T.",
+  "K.P.",
+  "Northern Areas"
+ ],
+ "PAN": [
+  "Emberá",
+  "Kuna Yala",
+  "Ngöbe Buglé"
+ ],
+ "PHL": [
+  "Angeles",
+  "Bacolod",
+  "Baguio",
+  "Butuan",
+  "Cagayan de Oro",
+  "Caloocan",
+  "Cebu (Highly Urbanized City)",
+  "Compostela Valley",
+  "Cotabato (Independent Component City)",
+  "Dagupan",
+  "General Santos",
+  "Iligan",
+  "Iloilo (Highly Urbanized City)",
+  "Lapu-Lapu",
+  "Las Pinas",
+  "Lucena",
+  "Makati",
+  "Malabon",
+  "Mandaluyong City",
+  "Mandaue",
+  "Manila",
+  "Marikina",
+  "Muntinlupa",
+  "Naga",
+  "Navotas",
+  "Olongapo",
+  "Ormoc",
+  "Paranaque",
+  "Pasay",
+  "Pasig",
+  "Pateros",
+  "Puerto Princesa",
+  "Samar",
+  "San Juan",
+  "Santiago",
+  "Tacloban",
+  "Taguig",
+  "Valenzuela",
+  "Zamboanga"
+ ],
+ "PNG": [
+  "National Capital District",
+  "North Solomons"
+ ],
+ "PRK": [
+  "Hamgyŏng-bukto",
+  "Hamgyŏng-namdo",
+  "Hwanghae-bukto",
+  "Hwanghae-namdo",
+  "P'yŏngan-bukto",
+  "P'yŏngan-namdo"
+ ],
+ "QAT": [
+  "Ad Dawhah",
+  "Al Khawr",
+  "Ar Rayyān"
+ ],
+ "RUS": [
+  "Chita",
+  "Chukchi Autonomous Okrug",
+  "City of St. Petersburg",
+  "Crimea",
+  "Gorno-Altay",
+  "Ingush",
+  "Maga Buryatdan",
+  "Moskovskaya",
+  "Nizhegorod",
+  "Sakha (Yakutia)",
+  "Sevastopol",
+  "Yevrey"
+ ],
+ "SAU": [
+  "Al Hudud ash Shamaliyah",
+  "Ar Riyad",
+  "Ash Sharqiyah"
+ ],
+ "SDN": [
+  "Gedarif",
+  "Gezira"
+ ],
+ "SLB": [
+  "Makira"
+ ],
+ "SOM": [
+  "Hiiraan",
+  "Shabeellaha Dhexe",
+  "Shabeellaha Hoose"
+ ],
+ "SPM": [
+  "Miquelon-Langlade",
+  "Saint-Pierre"
+ ],
+ "SRB": [
+  "Borski",
+  "Grad Beograd",
+  "Južno-Banatski",
+  "Kolubarski",
+  "Macvanski",
+  "Nišavski",
+  "Pcinjski",
+  "Pirotski",
+  "Podunavski",
+  "Pomoravski (District) [SRB-832]",
+  "Pomoravski (District) [SRB-833]",
+  "Severno-Backi",
+  "Severno-Banatski",
+  "Srednje-Banatski",
+  "Sremski",
+  "Šumadijski"
+ ],
+ "STP": [
+  "São Tomé"
+ ],
+ "SVK": [
+  "Košický",
+  "Nitriansky",
+  "Trenciansky",
+  "Trnavský",
+  "Žilinský"
+ ],
+ "SVN": [
+  "Kanal",
+  "Sveti Jurij",
+  "Zasavska",
+  "Šentjur pri Celju"
+ ],
+ "SYC": [
+  "English River",
+  "La Digue and Inner Islands",
+  "Outer Islands"
+ ],
+ "SYR": [
+  "Ar Raqqah",
+  "Dayr Az Zawr",
+  "Hasaka (Al Haksa)",
+  "Homs (Hims)",
+  "UNDOF"
+ ],
+ "TCA": [
+  "Providenciales and West Caicos",
+  "South Caicos and East Caicos"
+ ],
+ "TCD": [
+  "Barh El Gazel",
+  "Ville de N'Djamena"
+ ],
+ "THA": [
+  "Bangkok Metropolis"
+ ],
+ "TJK": [
+  "Leninabad",
+  "Tadzhikistan Territories"
+ ],
+ "TKM": [
+  "Chardzhou",
+  "Tashauz"
+ ],
+ "TLS": [
+  "Ambeno"
+ ],
+ "TTO": [
+  "Eastern Tobago",
+  "Western Tobago"
+ ],
+ "TUN": [
+  "Ben Arous (Tunis Sud)"
+ ],
+ "TUR": [
+  "K. Maras",
+  "Kinkkale",
+  "Zinguldak"
+ ],
+ "TZA": [
+  "Kaskazini-Pemba",
+  "Kaskazini-Unguja",
+  "Kusini-Pemba",
+  "Zanzibar South and Central"
+ ],
+ "UKR": [
+  "L'viv",
+  "Rivne",
+  "Sumy",
+  "Volyn",
+  "Zaporizhzhya"
+ ],
+ "UMI": [
+  "Wake Atoll"
+ ],
+ "UZB": [
+  "Bukhoro",
+  "Khorezm",
+  "Surkhandarya",
+  "Tashkent (Region) [UZB-372]",
+  "Tashkent (Region) [UZB-4828]"
+ ],
+ "VEN": [
+  "Vargas"
+ ],
+ "VNM": [
+  "Bà Rịa - Vũng Tàu",
+  "Bình Dương",
+  "Bình Phước",
+  "Bình Thuận",
+  "Bình Định",
+  "Bạc Liêu",
+  "Bắc Giang",
+  "Bến Tre",
+  "Hau Giang",
+  "Hà Giang",
+  "Hà Nam",
+  "Hòa Bình",
+  "Hải Dương",
+  "Kiên Giang",
+  "Kon Tum",
+  "Long An",
+  "Nam Định",
+  "Ninh Thuận",
+  "Phú Yên",
+  "Quàng Nam",
+  "Quảng Bình",
+  "Sóc Trăng",
+  "Thái Bình",
+  "Tiền Giang",
+  "Trà Vinh",
+  "Vĩnh Phúc",
+  "Yên Bái",
+  "Đông Bắc",
+  "Đông Nam Bộ",
+  "Đắk Nông",
+  "Đồng Bằng Sông Hồng"
+ ],
+ "YEM": [
+  "Al Dali'",
+  "Sa`dah"
+ ]
+}

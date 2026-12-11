@@ -11,9 +11,10 @@ set(ASSET_DIR "${APP_DIR}/assets")
 file(GLOB FACTBOOKS CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*-factbook.md")
 file(GLOB FLAGS CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/assets/flags/*.png")
 file(GLOB DIVISION_MAPS CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/map_data/divisions/*.topo.json")
+file(GLOB_RECURSE LEARN_CARDS CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/map_data/learn_cards/*.md")
 file(GLOB DIVISION_BLURBS CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/map_data/division-blurbs.json")
 set(DIVISION_INPUTS "${CMAKE_CURRENT_BINARY_DIR}/division-inputs.txt")
-file(GENERATE OUTPUT "${DIVISION_INPUTS}" CONTENT "${DIVISION_MAPS}\n${DIVISION_BLURBS}\n")
+file(GENERATE OUTPUT "${DIVISION_INPUTS}" CONTENT "${DIVISION_MAPS}\n${DIVISION_BLURBS}\n${LEARN_CARDS}\n")
 add_custom_command(
     OUTPUT "${ASSET_DIR}/atlas.bin"
     COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tools/pack_desktop_atlas.py" "${ASSET_DIR}/atlas.bin"
@@ -22,7 +23,7 @@ add_custom_command(
         "${CMAKE_CURRENT_SOURCE_DIR}/map_data/europe.topo.json"
         "${CMAKE_CURRENT_SOURCE_DIR}/map_data/factbook-cards.json"
         "${CMAKE_CURRENT_SOURCE_DIR}/map_data/division-capitals.json"
-        "${DIVISION_INPUTS}" ${DIVISION_MAPS} ${DIVISION_BLURBS} ${FACTBOOKS}
+        "${DIVISION_INPUTS}" ${DIVISION_MAPS} ${DIVISION_BLURBS} ${FACTBOOKS} ${LEARN_CARDS}
     VERBATIM
 )
 add_custom_command(

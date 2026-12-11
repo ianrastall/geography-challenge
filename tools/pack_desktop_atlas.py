@@ -10,6 +10,10 @@ import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
 MAP_DATA = ROOT / "map_data"
+LEARN_CARDS = MAP_DATA / "learn_cards"  # Written by tools/build_learn_cards.py.
+HIDDEN_CARD_FIELDS = {"Wikidata", "Database name"}  # Online links and review notes.
+# Written-card fields kept on Factbook cards, each placed after the named card field.
+WRITTEN_CARD_EXTRAS = [("Membership", "Government type"), ("GDP per Capita (PPP)", "Real GDP per capita")]
 PROFILE_ALIASES = {
     "BHS": "Bahamas, The", "COD": "Congo, Democratic Republic of the",
     "COG": "Congo, Republic of the", "FSM": "Micronesia, Federated States of",
@@ -64,6 +68,66 @@ def factbooks():
     return profiles
 
 
+def md_plain(value):
+    value = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", value).replace("**", "")
+    value = re.sub(r"(?<!\\)\*", "", value)
+    return value.replace("\\*", "*").replace("\\", "").replace("`", "").strip()
+
+
+def read_learn_card(path):
+    """A generated study card -> front matter, summary and (label, value) fields."""
+    text = path.read_text(encoding="utf-8-sig")
+    meta = {}
+    head = re.match(r"^---\n(.*?)\n---\n", text, flags=re.DOTALL)
+    if head:
+        for line in head[1].splitlines():
+            name, _, value = line.partition(": ")
+            meta[name] = json.loads(value)
+        text = text[head.end():]
+    summary, section, fields = "", "", []
+    for block in re.split(r"\n\s*\n", text):
+        block = block.strip()
+        if not block or block == "---" or block.startswith(("# ", "![")):
+            continue
+        if re.fullmatch(r"\*[^*].*\*", block, flags=re.DOTALL) and not block.startswith("*Source"):
+            continue  # Subtitles and image notes.
+        if block.startswith("## "):
+            section = md_plain(block[3:])
+            continue
+        if block.startswith("*Source"):
+            fields.append(("Source", md_plain(block.strip("*").partition(":")[2])))
+            continue
+        if block.startswith("- **"):
+            for line in block.splitlines():
+                match = re.match(r"^- \*\*(.+?):\*\*\s*(.*)$", line)
+                if match and match[1] not in HIDDEN_CARD_FIELDS:
+                    fields.append((md_plain(match[1]), md_plain(match[2])))
+            continue
+        quote = block.startswith("> ")
+        body = re.sub(r"^> ?", "", block, flags=re.MULTILINE)
+        if not section:
+            summary = summary or md_plain(body)
+            continue
+        labelled = re.match(r"^\*\*(.+?):\*\*\s*(.*)$", body, flags=re.DOTALL) if quote else None
+        if labelled:
+            prefix = "Flag" if section.startswith("Flag") else section
+            fields.append((f"{prefix} {md_plain(labelled[1])}", md_plain(labelled[2])))
+        else:
+            fields.append((section, md_plain(body)))
+    return meta, summary, fields
+
+
+def learn_cards():
+    countries, divisions = {}, {}
+    for path in sorted((LEARN_CARDS / "countries").glob("*.md")):
+        meta, summary, fields = read_learn_card(path)
+        countries[meta["code"]] = (meta, summary, fields)
+    for path in sorted((LEARN_CARDS / "divisions").glob("*/*.md")):
+        meta, summary, fields = read_learn_card(path)
+        divisions[meta["code"]] = divisions[(meta["country"], meta["name"])] = (meta, summary, fields)
+    return countries, divisions
+
+
 def read_map_json(name):
     return json.loads((MAP_DATA / name).read_text(encoding="utf-8"))
 
@@ -84,19 +148,32 @@ def profile_entry(props, profiles):
     return continent, []
 
 
-def country_card(props, profiles, archive):
+def country_card(props, profiles, archive, cards):
     reference_continent, fields = profile_entry(props, profiles)
     name, continent = props["name"], props["continent"]
     has_markdown = bool(fields)
     if has_markdown and continent == "Seven seas (open ocean)":
         continent = reference_continent
-    if not has_markdown and props.get("code") in archive:
+    card = cards.get(props.get("code"))
+    if card and card[0].get("factbook_code"):
+        # The full Factbook card replaces the shorter written card's text. Quiz
+        # eligibility still follows the written cards.
+        _, summary, card_fields = card
+        merged = list(card_fields)
+        # Keep the written cards' own fields beside the Factbook figures they complement.
+        for label, after in WRITTEN_CARD_EXTRAS:
+            value = next((value for written, value in fields if written == label), "")
+            if value:
+                at = next((i + 1 for i, (name, _) in enumerate(merged) if name == after), len(merged))
+                merged.insert(at, (label, value))
+        fields = [("Background", summary), *merged]
+    elif not has_markdown and props.get("code") in archive:
         fields = [
             *archive[props["code"]]["fields"].items(),
             ("Source", "CIA World Factbook archive"),
         ]
     capital = props.get("capital")
-    if not capital and has_markdown:
+    if not capital and fields:
         reported = next((value for label, value in fields if label == "Capital"), "")
         if reported and not reported.lower().startswith("no official") and reported.lower() != "none":
             capital = reported.split(" (", 1)[0]
@@ -124,7 +201,7 @@ def country_card(props, profiles, archive):
     }
 
 
-def region_card(props, profiles, blurbs):
+def region_card(props, profiles, blurbs, cards):
     country, name = props["country"], props["name"]
     continent = props.get("continent", "Europe")
     info = [("Country", country)]
@@ -136,7 +213,14 @@ def region_card(props, profiles, blurbs):
         info.append(("Centre location", props["capital_host"] + " (separate division)"))
     local_blurb = blurbs.get(props.get("division_code", "")) or blurbs.get(f"{country} / {name}")
     local_blurb = local_blurb or props.get("description", "")
-    if not props.get("division_code"):
+    card = cards.get(props.get("division_code")) or cards.get((country, name))
+    if card:
+        # Keep live map details the generated card may lack, such as newer capitals.
+        labels = {label for label, _ in card[2]}
+        extra = [(label, value) for label, value in info[1:] if label not in labels | {"Division type"}]
+        info = list(card[2])
+        info[2:2] = extra
+    if not props.get("division_code") and not card:
         _, fields = profile_entry({"name": country, "continent": continent}, profiles)
         for field, heading in [("Administrative Divisions", f"Administrative divisions of {country}"),
                                ("Background", f"{country} background")]:
@@ -145,7 +229,7 @@ def region_card(props, profiles, blurbs):
                 info.append((heading, value))
     return {
         **props,
-        "continent": continent, "study": bool(local_blurb), "quiz": True,
+        "continent": continent, "study": bool(local_blurb or card), "quiz": True,
         "summary": local_blurb or (f"{name} is part of {country}." if not props.get("division_code") else ""),
         "description": render_fields(info),
     }
@@ -166,7 +250,7 @@ class AtlasWriter:
         self.number(len(encoded))
         self.output.write(encoded)
 
-    def layer(self, name, topology, features, profiles, blurbs, archive):
+    def layer(self, name, topology, features, profiles, blurbs, archive, cards):
         self.text(name)
         regional = name.startswith("regions-")
         self.number(regional, "B")
@@ -188,7 +272,8 @@ class AtlasWriter:
         self.number(len(features))
         for feature, polygons in zip(features, polygons_by_place):
             props = feature["properties"]
-            info = region_card(props, profiles, blurbs) if regional else country_card(props, profiles, archive)
+            info = (region_card(props, profiles, blurbs, cards[1]) if regional
+                    else country_card(props, profiles, archive, cards[0]))
             for field in ("name", "continent", "country", "capital", "flag", "summary", "description"):
                 self.text(info.get(field))
             self.number(info["study"], "B")
@@ -210,6 +295,7 @@ def main():
     args = parser.parse_args()
     profiles = factbooks()
     archive = read_map_json("factbook-cards.json")["profiles"]
+    cards = learn_cards()
     world = read_map_json("world.topo.json")
     europe = read_map_json("europe.topo.json")
     layers = [("countries", world)] + [(name, europe) for name in europe["objects"] if name.startswith("regions-")]
@@ -246,7 +332,8 @@ def main():
         output.write(b"GCA1")
         writer = AtlasWriter(output)
         writer.number(len(layers))
-        total = sum(writer.layer(name, topology, topology["objects"][name]["geometries"], profiles, blurbs, archive)
+        total = sum(writer.layer(name, topology, topology["objects"][name]["geometries"], profiles, blurbs,
+                                 archive, cards)
                     for name, topology in layers)
     temp.replace(args.output)
     print(f"Packed {total} map features from {len(layers)} layers")

@@ -246,8 +246,8 @@ public:
         };
         pickCountry(L"Greenland");
         expect(shown(profile_) && layer().places[*selected_].authored && !layer().places[*selected_].quiz &&
-            learnText().find(L"CIA World Factbook archive") != std::wstring::npos,
-            "Archived territory profile did not appear in Learn");
+            learnText().find(L"The World Factbook") != std::wstring::npos,
+            "Factbook territory profile did not appear in Learn");
         pickCountry(L"Baykonur Cosmodrome");
         expect(learnText().find(L"Sputnik") != std::wstring::npos, "Contextual Factbook card did not appear in Learn");
         pickCountry(L"Bir Tawil");
